@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 40,
-  "version_code": 1040,
-  "version_name": "1.0.40",
-  "display_version": "v1.0.40 (build 1040)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=40",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@cad6f98b686c10a8b670aa705693c0e3ab37d1bc/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=40",
-  "apk_hash": "8744d9cdbade12d58a370bdfc6c2aac42cdaa9cbdee9abae4fb44d8b18b38cd7",
-  "apk_size_bytes": 17301063,
-  "apk_size": 17301063,
-  "changelog": "v1.0.40: 首頁書架相簿封面為影片時，定格預覽升級為第 2 秒清晰畫面，並支援於書架封面直接靜音循環播放前 10 秒或自訂區間（滑動與切換書架自動暫停省電）。",
-  "published_at": "2026-11-29 21:25:12"
+  "version": 41,
+  "version_code": 1041,
+  "version_name": "1.0.41",
+  "display_version": "v1.0.41 (build 1041)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=41",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@fac09be990a42659ef5e163780118b0265da4154/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=41",
+  "apk_hash": "0e86a0039d9e28f96888db6ac67a6c1c700548e2a1f7eec3660fa4ddd4b1d8ad",
+  "apk_size_bytes": 17301067,
+  "apk_size": 17301067,
+  "changelog": "v1.0.41: 全面啟動效能大優化 — 新增書架快照秒開、SQLite WAL 與直讀檔案快取（消除重複解碼圖片/影片與 FUSE 目錄掃描）、背景分桶索引（零主執行緒卡頓），並透過 MediaStore Generation 消除每次切回 App 重複全碟掃描。",
+  "published_at": "2026-11-29 22:30:24"
 }
