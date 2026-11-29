@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 39,
-  "version_code": 1039,
-  "version_name": "1.0.39",
-  "display_version": "v1.0.39 (build 1039)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=39",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@da802361154844958ecaeb2905aeb1a597c4ae87/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=39",
-  "apk_hash": "4a21a6ac6162c5969cc0e5335077678036bbed5f6294ad1197c7a87356b2e92c",
-  "apk_size_bytes": 17301067,
-  "apk_size": 17301067,
-  "changelog": "v1.0.39: 點進影片詳細頁面預設從頭完整全範圍播放，與雜誌相簿內的區間循環播放分離，並保留一鍵切換區間試播與自訂相簿播放區間功能。",
-  "published_at": "2026-11-29 18:29:31"
+  "version": 40,
+  "version_code": 1040,
+  "version_name": "1.0.40",
+  "display_version": "v1.0.40 (build 1040)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=40",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@cad6f98b686c10a8b670aa705693c0e3ab37d1bc/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=40",
+  "apk_hash": "8744d9cdbade12d58a370bdfc6c2aac42cdaa9cbdee9abae4fb44d8b18b38cd7",
+  "apk_size_bytes": 17301063,
+  "apk_size": 17301063,
+  "changelog": "v1.0.40: 首頁書架相簿封面為影片時，定格預覽升級為第 2 秒清晰畫面，並支援於書架封面直接靜音循環播放前 10 秒或自訂區間（滑動與切換書架自動暫停省電）。",
+  "published_at": "2026-11-29 21:25:12"
 }
