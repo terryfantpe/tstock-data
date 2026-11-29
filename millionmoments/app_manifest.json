@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 38,
-  "version_code": 1038,
-  "version_name": "1.0.38",
-  "display_version": "v1.0.38 (build 1038)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=38",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@cd51f8cbf47c158aacbfc3b19aa5f1b48feaf0b5/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=38",
-  "apk_hash": "3bfa4bb84266a1bb4fd9ff1cdfd29194792e19b21c0be89c19f1dc747db1f6bd",
-  "apk_size_bytes": 17301063,
-  "apk_size": 17301063,
-  "changelog": "v1.0.38: 相簿全新支援影音檔收入與雜誌頁內自動循環播放（預設前 10 秒），點擊影片可開啟完整播放器與自訂播放區間（支援雙滑桿精準剪輯區間、快捷起終點設定、加密縮圖快取與影片 GPS 足跡）。",
-  "published_at": "2026-11-29 15:48:06"
+  "version": 39,
+  "version_code": 1039,
+  "version_name": "1.0.39",
+  "display_version": "v1.0.39 (build 1039)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=39",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@da802361154844958ecaeb2905aeb1a597c4ae87/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=39",
+  "apk_hash": "4a21a6ac6162c5969cc0e5335077678036bbed5f6294ad1197c7a87356b2e92c",
+  "apk_size_bytes": 17301067,
+  "apk_size": 17301067,
+  "changelog": "v1.0.39: 點進影片詳細頁面預設從頭完整全範圍播放，與雜誌相簿內的區間循環播放分離，並保留一鍵切換區間試播與自訂相簿播放區間功能。",
+  "published_at": "2026-11-29 18:29:31"
 }
