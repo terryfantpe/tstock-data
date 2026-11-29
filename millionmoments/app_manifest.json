@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 36,
-  "version_code": 1036,
-  "version_name": "1.0.36",
-  "display_version": "v1.0.36 (build 1036)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=36",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@c361137aa70ce82654acfcaec9317b174118cab6/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=36",
-  "apk_hash": "0d8f06fd9b3f6f11f000a20513f137bdc0b936639320a20d414e32ff79a67b37",
-  "apk_size_bytes": 17235459,
-  "apk_size": 17235459,
-  "changelog": "v1.0.36: 全新擴充 7 款類翻頁模式（3D 書軸／實體紙角捲頁／立體相片卡堆疊／日式折本手風琴／3D 藝廊方盒／美術館視差滑移／靜謐溶鏡）與 8 款創意組頁風格（新增『同日大結合』同日相片自動成頁、『拍立得手札桌』立體白邊微傾拍立得、『35mm 底片接觸印相』真實底片齒孔與幀號、『電影寬銀幕分鏡』），閱讀中左下旋鈕即可一鍵切換體驗，並移除空白書架的隱藏目錄提示。",
-  "published_at": "2026-11-28 17:13:48"
+  "version": 37,
+  "version_code": 1037,
+  "version_name": "1.0.37",
+  "display_version": "v1.0.37 (build 1037)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=37",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@2448ed425a31889ca2f9cb55fdb35405dbfed8d0/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=37",
+  "apk_hash": "7726193b2a9121a717e61a915c3d3b74f8ddacd727e89dc4de4f04689aa107fb",
+  "apk_size_bytes": 17251847,
+  "apk_size": 17251847,
+  "changelog": "v1.0.37: 升級多書架左右滑動管理與完整工具列體驗、足跡地圖精準限定為目前書架內相片範圍，並優化書架頂部資訊呈現。",
+  "published_at": "2026-11-29 13:55:16"
 }
