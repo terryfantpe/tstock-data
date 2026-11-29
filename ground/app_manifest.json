@@ -1,14 +1,14 @@
 {
   "app_id": "com.bunker.ground",
-  "version": 59,
-  "version_name": "v59",
-  "display_version": "v1.2.59",
+  "version": 60,
+  "version_name": "v60",
+  "display_version": "v1.2.60",
   "min_apk_version": 1,
-  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=59",
-  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=59",
-  "bundle_hash": "b794adafc565f11c25637f19cf49bff0c15d6050c9ed07cfebcc83cafa31c777",
-  "bundle_size": 29714924,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=60",
+  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=60",
+  "bundle_hash": "2746c79b6db701281bc0b5f64d77997da441ef5ecabdce72b21b7ccc4b14bff6",
+  "bundle_size": 29714892,
   "delta_media_count": 212,
-  "changelog": "v1.2.59（全38隻寵物動態肢體引擎＋實感狙擊超載玩法＋極簡減字HUD）：1. 全新零閃爍 AnimatedPetActor 讓38隻戰寵依物種長腳邁步走（米咕/度咕萌龜步、犬貓獅熊狐狸四足小跑）、振翅高飛（鷹/鴿/隼/火鶴/聖光天馬/翡翠精靈雙層羽翼/蝶翼拍動騰空＋動態縮放地面陰影）、推進器懸浮（無人機/智腦/導航儀等離子噴射）與多足爬行／蛇行，全面套用至安全屋、地下地堡與設施內景；2. 強化實感核心玩法：門口與屋頂偷襲敵人支援直接點擊狙擊（🎯 1.5x 物資＋連擊倍數🔥×N）、新增⚡防線超載充能大招（15秒資源噴發＋波次加速＋萌寵狂奔）與極簡單行戰術目標條；3. 全面減字去噪：大幅精簡庭院上下膠囊、房間卡片、玩樂抽屜與戰鬥列文字，畫面乾淨俐落零重疊！",
-  "published_at": "2026-11-28 17:18:24"
+  "changelog": "v1.2.60（法醫審計全修復＋米咕/度咕真實龜殼配色足部＋跨模式戰績聯動＋地堡減字）：1. 米咕(蘇卡達象龜沙金殼#d6b882)與度咕(紅腿象龜炭黑橘斑殼#342a24/#e06b34)行走腳部100%對齊實圖龜殼配色與鱗紋；2. 修復 safehouseDB.js 5處隱藏屋404圖檔斷鏈（0 missing assets）、拔除 MigrationJourney 最後1處 scaleX 轉身閃爍、升級 ScrollCardRaidView 塔防室內英雄與萌寵為零閃爍動態渲染；3. 超載能量條與戰術目標條全面持久化並與輪迴/守屋/搶物資勝場自動聯動充能(+35%)，同步精簡地堡主畫面文字雜訊並清除 BattleView 死碼與計時器洩漏！",
+  "published_at": "2026-11-29 15:40:41"
 }
