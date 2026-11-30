@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 43,
-  "version_code": 1043,
-  "version_name": "1.0.43",
-  "display_version": "v1.0.43 (build 1043)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=43",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@4ee47f25adc6fcf196218be1e6faf216648868af/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=43",
-  "apk_hash": "12cb9e937c38c8ffaee27cd1d00655d23017949be69ebef4c18ff48e688efba0",
-  "apk_size_bytes": 17333835,
-  "apk_size": 17333835,
-  "changelog": "v1.0.43: 新增書架與資料夾「批次移除相簿」功能（不刪手機原檔），並於設定頁推出「相簿完整備份與還原」可攜式 JSON 備份（涵蓋相簿、風格、封面、美好文字、高光與影片播放區間）。",
-  "published_at": "2026-11-30 12:13:02"
+  "version": 44,
+  "version_code": 1044,
+  "version_name": "1.0.44",
+  "display_version": "v1.0.44 (build 1044)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=44",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@6823b5eb7d4973b8722fb26cfecd32266d70b540/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=44",
+  "apk_hash": "ac8f705764e2f9f743f8747a03535418bc4025a217edadcebed02dbf0a04104b",
+  "apk_size_bytes": 17333831,
+  "apk_size": 17333831,
+  "changelog": "v1.0.44: 大幅優化影片播放與翻頁效能——修復縮圖快取繞過 RAM 記憶體快取問題、影片改用極速關鍵影格解碼與四層備援並完全跳過置中計算、新增書架與上一頁預先快取及下一頁影片預熱待命，徹底解決滑動相本影片封面空白與翻頁延遲問題。",
+  "published_at": "2026-11-30 12:33:40"
 }
