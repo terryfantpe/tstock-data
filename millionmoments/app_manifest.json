@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 44,
-  "version_code": 1044,
-  "version_name": "1.0.44",
-  "display_version": "v1.0.44 (build 1044)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=44",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@6823b5eb7d4973b8722fb26cfecd32266d70b540/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=44",
-  "apk_hash": "ac8f705764e2f9f743f8747a03535418bc4025a217edadcebed02dbf0a04104b",
-  "apk_size_bytes": 17333831,
-  "apk_size": 17333831,
-  "changelog": "v1.0.44: 大幅優化影片播放與翻頁效能——修復縮圖快取繞過 RAM 記憶體快取問題、影片改用極速關鍵影格解碼與四層備援並完全跳過置中計算、新增書架與上一頁預先快取及下一頁影片預熱待命，徹底解決滑動相本影片封面空白與翻頁延遲問題。",
-  "published_at": "2026-11-30 12:33:40"
+  "version": 45,
+  "version_code": 1045,
+  "version_name": "1.0.45",
+  "display_version": "v1.0.45 (build 1045)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=45",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@3897e2e30a89274bcbad67d1ca562ea0dd04a7dd/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=45",
+  "apk_hash": "74066e815841081c44bb131f1de4443721e7a3232cfcd414379630508cb8e109",
+  "apk_size_bytes": 17333835,
+  "apk_size": 17333835,
+  "changelog": "v1.0.45: 加強資料夾瀏覽與書架隱私權限邊界——一般經典模式不再顯示隱藏目錄相關入口與清單；於進階管理完成目錄設定並移至經典書架後，經典書架、地圖與精選皆可完整正常顯示與瀏覽。",
+  "published_at": "2026-11-30 21:59:34"
 }
