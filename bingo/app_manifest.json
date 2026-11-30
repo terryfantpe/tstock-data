@@ -1,15 +1,15 @@
 {
-  "version": 86,
-  "version_name": "8.6.0",
+  "version": 87,
+  "version_name": "8.7.0",
   "min_apk_version": 1,
   "bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/bingo/app_bundle.zip",
   "fallback_bundle_url": "https://terryfantpe.github.io/tstock-data/bingo/app_bundle.zip",
-  "bundle_hash": "f01893537d81d8706d42392409267a5cb4df4023cfadc2617b78b1009ec87c8f",
-  "bundle_size": 580133,
+  "bundle_hash": "2005a6c8784892b822f628b3a1d3fedf01b8248df4714c1fdd7b4f2fa3e71ec5",
+  "bundle_size": 589520,
   "bundled_files": 8,
   "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/bingo/bingo_wuxing_v2.apk",
   "apk_hash": "c2ba9e8890c565398b50c2327e097efc7ff5c019bfc60d9b9d12ceb6199bdcbc",
   "apk_size": 18832871,
-  "published_at": "2026-11-28T09:33:03+08:00",
-  "release_notes": "V8.6.0 全棧審計修復版：Android非同步零凍結橋接＋歷史期數精確累加＋搜尋展開保持＋同步鈕防鎖死＋BINGO完整20球標示（46,831期）"
+  "published_at": "2026-11-30T10:48:27+08:00",
+  "release_notes": "V8.7.0 吃好吃滿大獎火力版：2,800期盲測冠軍核＋8/10/12碼保獎覆蓋輪轉（大樂透8碼全包28注/12碼20注、539全包21注/10碼18注、威力彩二區01~08全包必中、BINGO 12碼20注日均10次全6入桶）＋47,256期"
 }
