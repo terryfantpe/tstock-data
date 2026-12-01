@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 47,
-  "version_code": 1047,
-  "version_name": "1.0.47",
-  "display_version": "v1.0.47 (build 1047)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=47",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@19d44f2df6d6990f038c8d81db49808d09691dbd/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=47",
-  "apk_hash": "fd2ff10159a8ff06cc10260a33b97a719d9732e030a41c6429fd9a53e9c47159",
+  "version": 48,
+  "version_code": 1048,
+  "version_name": "1.0.48",
+  "display_version": "v1.0.48 (build 1048)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=48",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@bcdbd0883da1d390bf81824b0c43672c322d3bfc/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=48",
+  "apk_hash": "635a5d6692444376808ed83f8a40a5248b81d85049186a411443e82eb9dee0d1",
   "apk_size_bytes": 17350219,
   "apk_size": 17350219,
-  "changelog": "v1.0.47: 資料夾管理頁面改為嚴格對齊目前所在書架（僅顯示同書架已加入的目錄相簿），並新增資料夾瀏覽即時多張縮圖預覽與相片／影片數量標示（各目錄卡顯示最多 4 張縮圖與張數，進入子目錄頂部顯示最多 8 張即時預覽）。",
-  "published_at": "2026-12-01 19:17:48"
+  "changelog": "v1.0.48: 徹底修復大量影片黑畫面問題——新增防黑幀智慧探測（自動跳過 0 秒黑畫面淡入關鍵影格並自動失效舊黑幀快取）、移除盲目定時隱藏封面的機制（改由實際首幀渲染回呼觸發）、停用隱藏離屏頁 TextureView 避免硬體渲染器卡死，並分離播放準備與釋放執行緒池消除多執行緒衝突。",
+  "published_at": "2026-12-01 22:40:31"
 }
