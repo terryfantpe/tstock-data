@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 46,
-  "version_code": 1046,
-  "version_name": "1.0.46",
-  "display_version": "v1.0.46 (build 1046)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=46",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@598f79cb1172aa73faf9077226c3d250ef13afe1/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=46",
-  "apk_hash": "fae57641a9542c39f8f78d3367f9a018b886277074a714e71fe7e2de7dec4197",
+  "version": 47,
+  "version_code": 1047,
+  "version_name": "1.0.47",
+  "display_version": "v1.0.47 (build 1047)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=47",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@19d44f2df6d6990f038c8d81db49808d09691dbd/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=47",
+  "apk_hash": "fd2ff10159a8ff06cc10260a33b97a719d9732e030a41c6429fd9a53e9c47159",
   "apk_size_bytes": 17350219,
   "apk_size": 17350219,
-  "changelog": "v1.0.46: 新增 6 種相片與影片排序模式（時間由新到舊／由舊到新、自然檔名順序 A→Z／逆序 Z→A、檔案大小由大到小／由小到大），並打造專屬「書架封面預焙雙層快取（RAM＋AES-256 加密硬碟＋SQLite 封面中繼快照）」，徹底免去每次進入書架重算封面造成的延遲。",
-  "published_at": "2026-12-01 13:01:57"
+  "changelog": "v1.0.47: 資料夾管理頁面改為嚴格對齊目前所在書架（僅顯示同書架已加入的目錄相簿），並新增資料夾瀏覽即時多張縮圖預覽與相片／影片數量標示（各目錄卡顯示最多 4 張縮圖與張數，進入子目錄頂部顯示最多 8 張即時預覽）。",
+  "published_at": "2026-12-01 19:17:48"
 }
