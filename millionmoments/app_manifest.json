@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 48,
-  "version_code": 1048,
-  "version_name": "1.0.48",
-  "display_version": "v1.0.48 (build 1048)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=48",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@bcdbd0883da1d390bf81824b0c43672c322d3bfc/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=48",
-  "apk_hash": "635a5d6692444376808ed83f8a40a5248b81d85049186a411443e82eb9dee0d1",
-  "apk_size_bytes": 17350219,
-  "apk_size": 17350219,
-  "changelog": "v1.0.48: 徹底修復大量影片黑畫面問題——新增防黑幀智慧探測（自動跳過 0 秒黑畫面淡入關鍵影格並自動失效舊黑幀快取）、移除盲目定時隱藏封面的機制（改由實際首幀渲染回呼觸發）、停用隱藏離屏頁 TextureView 避免硬體渲染器卡死，並分離播放準備與釋放執行緒池消除多執行緒衝突。",
-  "published_at": "2026-12-01 22:40:31"
+  "version": 49,
+  "version_code": 1049,
+  "version_name": "1.0.49",
+  "display_version": "v1.0.49 (build 1049)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=49",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@95fcb67603c3049514773bd1ec18f22e4b771055/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=49",
+  "apk_hash": "c28fb6facb671bf3f539e47476317612f802afa308c7fa7877b58fbd93459c84",
+  "apk_size_bytes": 17799659,
+  "apk_size": 17799659,
+  "changelog": "v1.0.49: 影片播放核心全面升級為 Google Media3 ExoPlayer 引擎，內建硬體解碼失敗自動回退軟體解碼＋1.5 秒靜默黑畫面自癒切換機制、原生無縫區間循環與全格式容器支援（MP4/MOV/HEVC/HDR/MKV/WebM），並改以 FileDescriptor 擷取縮圖徹底根治影片黑畫面不動問題。",
+  "published_at": "2026-12-01 23:09:04"
 }
