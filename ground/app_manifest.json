@@ -1,14 +1,14 @@
 {
   "app_id": "com.bunker.ground",
-  "version": 60,
-  "version_name": "v60",
-  "display_version": "v1.2.60",
+  "version": 61,
+  "version_name": "v61",
+  "display_version": "v1.2.61",
   "min_apk_version": 1,
-  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=60",
-  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=60",
-  "bundle_hash": "2746c79b6db701281bc0b5f64d77997da441ef5ecabdce72b21b7ccc4b14bff6",
-  "bundle_size": 29714892,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=61",
+  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=61",
+  "bundle_hash": "c3c34ee5461b477cf83b2040db6faedf2338c6781e166dda22f1df173cd3f58f",
+  "bundle_size": 29722786,
   "delta_media_count": 212,
-  "changelog": "v1.2.60（法醫審計全修復＋米咕/度咕真實龜殼配色足部＋跨模式戰績聯動＋地堡減字）：1. 米咕(蘇卡達象龜沙金殼#d6b882)與度咕(紅腿象龜炭黑橘斑殼#342a24/#e06b34)行走腳部100%對齊實圖龜殼配色與鱗紋；2. 修復 safehouseDB.js 5處隱藏屋404圖檔斷鏈（0 missing assets）、拔除 MigrationJourney 最後1處 scaleX 轉身閃爍、升級 ScrollCardRaidView 塔防室內英雄與萌寵為零閃爍動態渲染；3. 超載能量條與戰術目標條全面持久化並與輪迴/守屋/搶物資勝場自動聯動充能(+35%)，同步精簡地堡主畫面文字雜訊並清除 BattleView 死碼與計時器洩漏！",
-  "published_at": "2026-11-29 15:40:41"
+  "changelog": "v1.2.61（全新種植農園＋武器鍛造工坊與全模式實戰屬性加成）：1. 新增安全屋／地堡直達「🌱 種植農園」：6 格可擴充農地、6 種末日農作物（脆嫩萵苣/輻射馬鈴薯/地獄朝天椒/晶簇能量草/強化鋼竹/黃金基因瓜），支援一鍵全種、💧澆水加速 -40% 與 🌾一鍵全收成，收成除產出海量糧水鐵鑽外更掉落 5 種專屬鍛造素材；2. 新增「⚒️ 武器工坊」：8 把可鍛造＆精煉 Lv.1~10 神兵（碳鋼開山刀、朝天椒噴火槍、碳鋼電磁狙擊槍、晶能偏折動力盾、超導晶簇雷射矛、焦土辣椒爆破砲、黃金基因生機甲、雙核軌道光刃），支援 3 槽主戰裝備（100% 生效）＋未裝備軍械庫圖鑑被動（15% 疊加）；3. 真實戰鬥屬性加成全面寫入 calculateHeroStats 與 computeSafehouseStats，全隊攻/血/防/暴擊/暴傷在所有戰鬥模式即時飆升！",
+  "published_at": "2026-12-02 18:39:10"
 }
