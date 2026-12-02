@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 50,
-  "version_code": 1050,
-  "version_name": "1.0.50",
-  "display_version": "v1.0.50 (build 1050)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=50",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@47812b37e8ed5deb1630a5bf32251ce92d27ed37/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=50",
-  "apk_hash": "306ceeeb1a80eda83d43b82040861bf06bbe2bdbdcb497a3de61a3340cd07ca0",
-  "apk_size_bytes": 17799655,
-  "apk_size": 17799655,
-  "changelog": "v1.0.50: 保留各書架精確捲動位置——進入相簿閱讀後按返回、切換底部頁籤或切換不同書架時，皆會直接回到原本停駐的書架捲動位置，不再跳回頂部。",
-  "published_at": "2026-12-02 15:24:40"
+  "version": 51,
+  "version_code": 1051,
+  "version_name": "1.0.51",
+  "display_version": "v1.0.51 (build 1051)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=51",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@e5108531f079ceaf872ba1d31c593dccc13eb275/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=51",
+  "apk_hash": "f795e4ac62e59c9fbfd560655bfd092ca3f38fec6935c7d890f639e9d9937b7a",
+  "apk_size_bytes": 17799659,
+  "apk_size": 17799659,
+  "changelog": "v1.0.51: 修復部分 720×1280 直式／HEVC／HDR 影片黑畫面問題——縮圖解碼遇黑幀自動改採原圖解碼並自動更新舊快取、播放期間加入 TextureView 像素級黑畫面即時偵測並強制切換純軟體解碼器，全螢幕播放再增設 SurfaceView 硬體直出第三層備援與直式旋轉矩陣修正。",
+  "published_at": "2026-12-03 05:22:46"
 }
