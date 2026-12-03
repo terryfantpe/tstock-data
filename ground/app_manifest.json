@@ -1,14 +1,14 @@
 {
   "app_id": "com.bunker.ground",
-  "version": 61,
-  "version_name": "v61",
-  "display_version": "v1.2.61",
+  "version": 62,
+  "version_name": "v62",
+  "display_version": "v1.2.62",
   "min_apk_version": 1,
-  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=61",
-  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=61",
-  "bundle_hash": "c3c34ee5461b477cf83b2040db6faedf2338c6781e166dda22f1df173cd3f58f",
-  "bundle_size": 29722786,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=62",
+  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=62",
+  "bundle_hash": "60ba4e707eb99ca175680605063c0c59c68e3ed8c9108d7a8d7e351c290c8aea",
+  "bundle_size": 29726385,
   "delta_media_count": 212,
-  "changelog": "v1.2.61（全新種植農園＋武器鍛造工坊與全模式實戰屬性加成）：1. 新增安全屋／地堡直達「🌱 種植農園」：6 格可擴充農地、6 種末日農作物（脆嫩萵苣/輻射馬鈴薯/地獄朝天椒/晶簇能量草/強化鋼竹/黃金基因瓜），支援一鍵全種、💧澆水加速 -40% 與 🌾一鍵全收成，收成除產出海量糧水鐵鑽外更掉落 5 種專屬鍛造素材；2. 新增「⚒️ 武器工坊」：8 把可鍛造＆精煉 Lv.1~10 神兵（碳鋼開山刀、朝天椒噴火槍、碳鋼電磁狙擊槍、晶能偏折動力盾、超導晶簇雷射矛、焦土辣椒爆破砲、黃金基因生機甲、雙核軌道光刃），支援 3 槽主戰裝備（100% 生效）＋未裝備軍械庫圖鑑被動（15% 疊加）；3. 真實戰鬥屬性加成全面寫入 calculateHeroStats 與 computeSafehouseStats，全隊攻/血/防/暴擊/暴傷在所有戰鬥模式即時飆升！",
-  "published_at": "2026-12-02 18:39:10"
+  "changelog": "v1.2.62（星露谷×卡通農場級「溫室農園」介面大改版＋全專案審計更新）：1. 溫室農園全面重構為實景玻璃溫室（ug_farm_hd.png）＋ 3×3 九格立體木框耕土畦床（乾土/澆水深色濕土/紫金施肥土質感差異）；2. 新增 4 階段 SVG 真實植物成長視覺（嫩芽→搖曳幼苗→結果花苞→發光成熟作物）與每格專屬飄浮收成特效；3. 參考星露谷/卡通農場打造 5 合 1 農具列（✨智慧/🌱播種/💧澆水/🧪施肥/🌾收割），支援按住滑動連續掃田操作、溫室微氣象循環（暖陽光合/營養水霧/豐收極光）、農園等級永久產量加成與 ★/★★/★★★ 黃金奇蹟大豐收暴擊！",
+  "published_at": "2026-12-03 21:31:30"
 }
