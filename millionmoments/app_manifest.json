@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 51,
-  "version_code": 1051,
-  "version_name": "1.0.51",
-  "display_version": "v1.0.51 (build 1051)",
-  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=51",
-  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@e5108531f079ceaf872ba1d31c593dccc13eb275/millionmoments/MillionMoments.apk",
-  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=51",
-  "apk_hash": "f795e4ac62e59c9fbfd560655bfd092ca3f38fec6935c7d890f639e9d9937b7a",
-  "apk_size_bytes": 17799659,
-  "apk_size": 17799659,
-  "changelog": "v1.0.51: 修復部分 720×1280 直式／HEVC／HDR 影片黑畫面問題——縮圖解碼遇黑幀自動改採原圖解碼並自動更新舊快取、播放期間加入 TextureView 像素級黑畫面即時偵測並強制切換純軟體解碼器，全螢幕播放再增設 SurfaceView 硬體直出第三層備援與直式旋轉矩陣修正。",
-  "published_at": "2026-12-03 05:22:46"
+  "version": 52,
+  "version_code": 1052,
+  "version_name": "1.0.52",
+  "display_version": "v1.0.52 (build 1052)",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/millionmoments/MillionMoments.apk?v=52",
+  "apk_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@d28acbd73f6fb3d80d3008cc9f7d9e21d2f01984/millionmoments/MillionMoments.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/millionmoments/MillionMoments.apk?v=52",
+  "apk_hash": "db1f7970d5440f6ab5558282cf746990ed0dc8299e7de476828684a3ee6b3406",
+  "apk_size_bytes": 17832427,
+  "apk_size": 17832427,
+  "changelog": "v1.0.52: 影片資訊全面升級為「影片詳細與編碼診斷」面板——完整顯示 Codec、Profile/Level、編碼尺寸與 16px 對齊、色彩空間/位元深度/HDR、ExoPlayer 即時渲染層級與啟用解碼器/錯誤事件、縮圖探測結果，以及本機所有硬體/軟體解碼器解析度上限與相容性矩陣，並支援一鍵複製診斷報告方便除錯。",
+  "published_at": "2026-12-03 21:27:53"
 }
