@@ -1,15 +1,15 @@
 {
   "app_id": "com.millionmoments.album",
-  "version": 53,
-  "version_code": 1053,
-  "version_name": "1.0.53",
-  "display_version": "v1.0.53 (build 1053)",
-  "apk_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
-  "apk_cdn_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
-  "apk_pages_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
-  "apk_hash": "0311a260394050114586a506fe8bd7a4da0d535af1bde804b704b9fbc56c958c",
+  "version": 54,
+  "version_code": 1054,
+  "version_name": "1.0.54",
+  "display_version": "v1.0.54 (build 1054)",
+  "apk_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v54/MillionMoments.apk",
+  "apk_cdn_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v54/MillionMoments.apk",
+  "apk_pages_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v54/MillionMoments.apk",
+  "apk_hash": "7d452bbc40805e19edab35dbc95e4dbe230e250f5bbf8d61c8933dcb653d9465",
   "apk_size_bytes": 17832427,
   "apk_size": 17832427,
-  "changelog": "v1.0.53: 徹底修復 avc1.64001F 等影片在雜誌內頁沒有縮圖或無法自動播放（點進去卻可播放）的問題——移除雜誌內頁 ClippingMediaSource 限制並升級為與全螢幕同級的三層備援（含 SurfaceView HWC 直出）、新增 MediaExtractor+MediaCodec 軟解縮圖第七層備援與亮幀即時回補快取、提高單頁同時播放影片上限並消除 3D 翻頁中途搶掛 TextureView 的干擾。",
-  "published_at": "2026-12-08 11:52:07"
+  "changelog": "v1.0.54: 新增本機相片與影片索引快取（SQLite media_index_cache + folder_catalog_cache），啟動 App 約 50ms 內即預載完整相簿清單與相片內容，點進任何相簿立即秒開瀏覽、背景再靜默同步新增與異動檔案；首次建立快取同步期間亦改顯示「正在讀取相簿相片…」取代誤報「這本相簿還沒有相片」。",
+  "published_at": "2026-12-08 18:54:26"
 }
