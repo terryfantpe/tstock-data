@@ -1,0 +1,14 @@
+{
+  "app_id": "com.bunker.ground",
+  "version": 63,
+  "version_name": "v63",
+  "display_version": "v1.2.63",
+  "min_apk_version": 1,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/ground/app_bundle.zip?v=63",
+  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/ground/app_bundle.zip?v=63",
+  "bundle_hash": "deb41b5c24b4a87c69b44ef4ef7378bb0016eeddc56f150028ce40b052387af6",
+  "bundle_size": 29732872,
+  "delta_media_count": 212,
+  "changelog": "v1.2.63（全新 360° 互動 3D 擺設空間＋14 種實戰加成 3D 立體家具與武裝）：1. 新增安全屋／地堡一鍵進入「🧊 3D 擺設空間」，採用真 GPU CSS 3D 等角立體視角，支援手指／滑鼠 360° 拖曳旋轉、傾角調整、縮放與 3 種快捷鏡頭（↖等角／↗右側／👁️俯視），背面與左側立體牆面隨旋轉自動淡隱零遮擋；2. 內建 6×6 共 36 格互動 3D 地磚、4 種 3D 房間主題（賽博鋼堡／暖木小屋／翡翠溫室／黃金秘殿）與 14 種多面立體 3D 可擺放物品（種植箱、黃金樹、神兵架、雷射砲、休眠床、和牛火鍋桌、電玩機、黃金保險庫、萌龜溫泉池、101 榮耀碑等），支援點擊落地彈跳擺放、↻ 90° 旋轉、✋ 免費移動與 🗑️ 80% 退料收回；3. 所有擺放的 3D 物品皆即時提供全隊攻/血/防/暴擊/暴傷與每小時資源產能加成，且英雄與萌寵同步站立於你的 3D 房間內互動！",
+  "published_at": "2026-12-06 23:22:27"
+}

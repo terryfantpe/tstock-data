@@ -1,0 +1,3051 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-04 21:32:10",
+  "db_source": "TSTOCK.db",
+  "latest_date": "2026-12-04",
+  "pages_url": "https://terryfantpe.github.io/tstock-data",
+  "files": [
+    {
+      "date": "2026-12-04",
+      "file": "market_2026-12-04.json",
+      "size": 1317117,
+      "stats": {
+        "price_count": 1956,
+        "inst_count": 1843,
+        "margin_count": 2226,
+        "lending_count": 2085,
+        "lending_diff_count": 2226,
+        "day_trade_count": 1608
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1956
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 720
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 768
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 844
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 808
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 865
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1171
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1075
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1241
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1072
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1091
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "file": "market_2026-12-03.json",
+      "size": 1317427,
+      "stats": {
+        "price_count": 1966,
+        "inst_count": 1837,
+        "margin_count": 2226,
+        "lending_count": 2083,
+        "lending_diff_count": 2226,
+        "day_trade_count": 1619
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1966
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 735
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 757
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 841
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 808
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 871
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1154
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1080
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1242
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1072
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1095
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "file": "market_2026-12-02.json",
+      "size": 1322325,
+      "stats": {
+        "price_count": 1968,
+        "inst_count": 1861,
+        "margin_count": 2227,
+        "lending_count": 2083,
+        "lending_diff_count": 2227,
+        "day_trade_count": 1633
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1968
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 732
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 772
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 841
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 808
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 872
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1181
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1089
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1242
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1072
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "file": "market_2026-12-01.json",
+      "size": 1323983,
+      "stats": {
+        "price_count": 1975,
+        "inst_count": 1867,
+        "margin_count": 2225,
+        "lending_count": 2082,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1625
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1975
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 729
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 781
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 807
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 879
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1170
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1086
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1242
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "file": "market_2026-11-30.json",
+      "size": 1322651,
+      "stats": {
+        "price_count": 1971,
+        "inst_count": 1872,
+        "margin_count": 2225,
+        "lending_count": 2080,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1624
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1971
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 722
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 786
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 807
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 876
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1181
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1086
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1240
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1095
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "file": "market_2026-11-27.json",
+      "size": 1313757,
+      "stats": {
+        "price_count": 1961,
+        "inst_count": 1849,
+        "margin_count": 2225,
+        "lending_count": 2079,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1615
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1961
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 710
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 755
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 862
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1174
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1094
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1099
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "file": "market_2026-11-26.json",
+      "size": 1319291,
+      "stats": {
+        "price_count": 1979,
+        "inst_count": 1866,
+        "margin_count": 2225,
+        "lending_count": 2079,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1635
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1979
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 744
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 773
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 880
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1188
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1093
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1099
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "file": "market_2026-11-25.json",
+      "size": 1319316,
+      "stats": {
+        "price_count": 1964,
+        "inst_count": 1874,
+        "margin_count": 2225,
+        "lending_count": 2077,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1672
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1964
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 750
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 781
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 838
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 866
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1207
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1093
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1098
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "file": "market_2026-11-24.json",
+      "size": 1321637,
+      "stats": {
+        "price_count": 1988,
+        "inst_count": 1887,
+        "margin_count": 2225,
+        "lending_count": 2075,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1572
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1988
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 700
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 804
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 836
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 889
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1162
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1083
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1099
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "file": "market_2026-11-23.json",
+      "size": 1324512,
+      "stats": {
+        "price_count": 1972,
+        "inst_count": 1893,
+        "margin_count": 2225,
+        "lending_count": 2074,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1684
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "OK",
+          "count": 1972
+        },
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1972
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 766
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 800
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 836
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 873
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1224
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1093
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1238
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1099
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "file": "market_2026-11-20.json",
+      "size": 1328326,
+      "stats": {
+        "price_count": 1981,
+        "inst_count": 1895,
+        "margin_count": 2224,
+        "lending_count": 2072,
+        "lending_diff_count": 2224,
+        "day_trade_count": 1697
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1981
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 779
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 808
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 835
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 883
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1220
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1237
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1098
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "file": "market_2026-11-19.json",
+      "size": 1325809,
+      "stats": {
+        "price_count": 1974,
+        "inst_count": 1896,
+        "margin_count": 2223,
+        "lending_count": 2071,
+        "lending_diff_count": 2223,
+        "day_trade_count": 1709
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1974
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 778
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 834
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 876
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1210
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1237
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1098
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "file": "market_2026-11-18.json",
+      "size": 1320772,
+      "stats": {
+        "price_count": 1969,
+        "inst_count": 1872,
+        "margin_count": 2224,
+        "lending_count": 2073,
+        "lending_diff_count": 2224,
+        "day_trade_count": 1663
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1969
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 749
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 782
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 835
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 871
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1195
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1238
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1098
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "file": "market_2026-11-17.json",
+      "size": 1321523,
+      "stats": {
+        "price_count": 1964,
+        "inst_count": 1873,
+        "margin_count": 2225,
+        "lending_count": 2073,
+        "lending_diff_count": 2225,
+        "day_trade_count": 1670
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "daily_2300_cloud_upload",
+          "status": "OK",
+          "count": 12
+        },
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "OK",
+          "count": 1964
+        },
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1964
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 671
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 782
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 732
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 742
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 867
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 999
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1091
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1341
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1015
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "file": "market_2026-11-16.json",
+      "size": 1322818,
+      "stats": {
+        "price_count": 1974,
+        "inst_count": 1877,
+        "margin_count": 2224,
+        "lending_count": 2072,
+        "lending_diff_count": 2224,
+        "day_trade_count": 1674
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "daily_2300_cloud_upload",
+          "status": "OK",
+          "count": 31
+        },
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "OK",
+          "count": 1974
+        },
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1974
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 742
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 787
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 834
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 806
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 878
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1200
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1238
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "file": "market_2026-11-13.json",
+      "size": 1319060,
+      "stats": {
+        "price_count": 1973,
+        "inst_count": 1865,
+        "margin_count": 2222,
+        "lending_count": 2070,
+        "lending_diff_count": 2222,
+        "day_trade_count": 1660
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "OK",
+          "count": 1973
+        },
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1973
+        },
+        {
+          "market": "G03",
+          "task": "g03_cloud_upload",
+          "status": "OK",
+          "count": 2018
+        },
+        {
+          "market": "G03",
+          "task": "g03_verify",
+          "status": "OK",
+          "count": 2018
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 743
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 776
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 834
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 805
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 876
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1180
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1089
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1236
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "file": "market_2026-11-12.json",
+      "size": 1317364,
+      "stats": {
+        "price_count": 1965,
+        "inst_count": 1863,
+        "margin_count": 2221,
+        "lending_count": 2071,
+        "lending_diff_count": 2221,
+        "day_trade_count": 1651
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 744
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 776
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 835
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 804
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 869
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1187
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1236
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "file": "market_2026-11-11.json",
+      "size": 1316821,
+      "stats": {
+        "price_count": 1968,
+        "inst_count": 1867,
+        "margin_count": 2219,
+        "lending_count": 2070,
+        "lending_diff_count": 2219,
+        "day_trade_count": 1631
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 739
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 785
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 834
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 803
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 872
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1170
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1082
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1236
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1071
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "file": "market_2026-11-10.json",
+      "size": 1316753,
+      "stats": {
+        "price_count": 1965,
+        "inst_count": 1865,
+        "margin_count": 2214,
+        "lending_count": 2066,
+        "lending_diff_count": 2214,
+        "day_trade_count": 1662
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 736
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 775
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 830
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 868
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1201
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1236
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "file": "market_2026-11-09.json",
+      "size": 1322200,
+      "stats": {
+        "price_count": 1984,
+        "inst_count": 1883,
+        "margin_count": 2214,
+        "lending_count": 2065,
+        "lending_diff_count": 2214,
+        "day_trade_count": 1669
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 751
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 791
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 883
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1208
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1092
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1236
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1099
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "file": "market_2026-11-06.json",
+      "size": 1324579,
+      "stats": {
+        "price_count": 1974,
+        "inst_count": 1893,
+        "margin_count": 2214,
+        "lending_count": 2064,
+        "lending_diff_count": 2214,
+        "day_trade_count": 1704
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 798
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 875
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1218
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1091
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "file": "market_2026-11-05.json",
+      "size": 1321121,
+      "stats": {
+        "price_count": 1979,
+        "inst_count": 1880,
+        "margin_count": 2213,
+        "lending_count": 2063,
+        "lending_diff_count": 2213,
+        "day_trade_count": 1659
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 775
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 789
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 882
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1204
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1091
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1234
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "file": "market_2026-11-04.json",
+      "size": 1317599,
+      "stats": {
+        "price_count": 1981,
+        "inst_count": 1887,
+        "margin_count": 2213,
+        "lending_count": 2063,
+        "lending_diff_count": 2213,
+        "day_trade_count": 1002
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 797
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 725
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1002
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1234
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1100
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "file": "market_2026-11-03.json",
+      "size": 1319149,
+      "stats": {
+        "price_count": 1967,
+        "inst_count": 1883,
+        "margin_count": 2212,
+        "lending_count": 2063,
+        "lending_diff_count": 2212,
+        "day_trade_count": 1653
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 742
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 795
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 873
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1197
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1088
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1234
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1070
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1094
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "file": "market_2026-11-02.json",
+      "size": 1309684,
+      "stats": {
+        "price_count": 1958,
+        "inst_count": 1850,
+        "margin_count": 2211,
+        "lending_count": 2064,
+        "lending_diff_count": 2211,
+        "day_trade_count": 1617
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 725
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 763
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 861
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1185
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "file": "market_2026-10-30.json",
+      "size": 1318359,
+      "stats": {
+        "price_count": 1969,
+        "inst_count": 1883,
+        "margin_count": 2211,
+        "lending_count": 2064,
+        "lending_diff_count": 2211,
+        "day_trade_count": 1628
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 734
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 796
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 874
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1192
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1095
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "file": "market_2026-10-29.json",
+      "size": 1309789,
+      "stats": {
+        "price_count": 1960,
+        "inst_count": 1845,
+        "margin_count": 2211,
+        "lending_count": 2064,
+        "lending_diff_count": 2211,
+        "day_trade_count": 1570
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 701
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 760
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 868
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1153
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1085
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1092
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "file": "market_2026-10-28.json",
+      "size": 1314749,
+      "stats": {
+        "price_count": 1968,
+        "inst_count": 1875,
+        "margin_count": 2211,
+        "lending_count": 2064,
+        "lending_diff_count": 2211,
+        "day_trade_count": 1592
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 709
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 785
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 872
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1161
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1090
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1096
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "file": "market_2026-10-27.json",
+      "size": 1226475,
+      "stats": {
+        "price_count": 1969,
+        "inst_count": 1863,
+        "margin_count": 1871,
+        "lending_count": 1724,
+        "lending_diff_count": 1871,
+        "day_trade_count": 628
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 628
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 772
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 829
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 872
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 0
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1091
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1097
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "file": "market_2026-10-22.json",
+      "size": 1319680,
+      "stats": {
+        "price_count": 1957,
+        "inst_count": 1868,
+        "margin_count": 2238,
+        "lending_count": 2064,
+        "lending_diff_count": 2238,
+        "day_trade_count": 1595
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 843
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 788
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 932
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 868
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1080
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1306
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1089
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "file": "market_2026-10-21.json",
+      "size": 1320555,
+      "stats": {
+        "price_count": 1964,
+        "inst_count": 1869,
+        "margin_count": 2237,
+        "lending_count": 2064,
+        "lending_diff_count": 2237,
+        "day_trade_count": 1608
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 843
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 782
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 931
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 801
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 869
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1239
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1306
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1095
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "file": "market_2026-10-20.json",
+      "size": 1319031,
+      "stats": {
+        "price_count": 1962,
+        "inst_count": 1848,
+        "margin_count": 2237,
+        "lending_count": 2062,
+        "lending_diff_count": 2237,
+        "day_trade_count": 1608
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 842
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 761
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 931
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 801
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 869
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1237
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1306
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1093
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "file": "market_2026-10-19.json",
+      "size": 1318911,
+      "stats": {
+        "price_count": 1960,
+        "inst_count": 1855,
+        "margin_count": 2237,
+        "lending_count": 2060,
+        "lending_diff_count": 2237,
+        "day_trade_count": 1594
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 841
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 768
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 931
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 801
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 870
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1235
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1087
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1306
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1090
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "file": "market_2026-10-16.json",
+      "size": 1316943,
+      "stats": {
+        "price_count": 1954,
+        "inst_count": 1847,
+        "margin_count": 2236,
+        "lending_count": 2059,
+        "lending_diff_count": 2236,
+        "day_trade_count": 1611
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 841
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 768
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 931
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 801
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 712
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1232
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1079
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1305
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1069
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1089
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "file": "market_2026-10-15.json",
+      "size": 1321516,
+      "stats": {
+        "price_count": 1963,
+        "inst_count": 1863,
+        "margin_count": 2235,
+        "lending_count": 2060,
+        "lending_diff_count": 2235,
+        "day_trade_count": 1635
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 777
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 932
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 872
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1228
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1086
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1303
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1068
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1091
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "file": "market_2026-10-14.json",
+      "size": 1318611,
+      "stats": {
+        "price_count": 1960,
+        "inst_count": 1866,
+        "margin_count": 2235,
+        "lending_count": 2060,
+        "lending_diff_count": 2235,
+        "day_trade_count": 1579
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 838
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 780
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 932
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 868
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1226
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1086
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1303
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1067
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1092
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "file": "market_2026-10-13.json",
+      "size": 1320859,
+      "stats": {
+        "price_count": 1961,
+        "inst_count": 1861,
+        "margin_count": 2235,
+        "lending_count": 2057,
+        "lending_diff_count": 2235,
+        "day_trade_count": 1623
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 773
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 932
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 713
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1225
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1088
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1303
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1067
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1093
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "file": "market_2026-10-12.json",
+      "size": 1320626,
+      "stats": {
+        "price_count": 1960,
+        "inst_count": 1872,
+        "margin_count": 2235,
+        "lending_count": 2055,
+        "lending_diff_count": 2235,
+        "day_trade_count": 1603
+      },
+      "task_log": [
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 840
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 787
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 932
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 802
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 868
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1221
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1085
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1303
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1067
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1092
+        }
+      ]
+    }
+  ],
+  "g03_files": [
+    {
+      "date": "20260904",
+      "file": "g03_20260904.json"
+    },
+    {
+      "date": "20260828",
+      "file": "g03_20260828.json"
+    },
+    {
+      "date": "20260821",
+      "file": "g03_20260821.json"
+    },
+    {
+      "date": "20260814",
+      "file": "g03_20260814.json"
+    },
+    {
+      "date": "20260807",
+      "file": "g03_20260807.json"
+    },
+    {
+      "date": "20260731",
+      "file": "g03_20260731.json"
+    },
+    {
+      "date": "20260724",
+      "file": "g03_20260724.json"
+    },
+    {
+      "date": "20260911",
+      "file": "g03_20260911.json"
+    },
+    {
+      "date": "20260918",
+      "file": "g03_20260918.json"
+    },
+    {
+      "date": "20261113",
+      "file": "g03_20261113.json"
+    },
+    {
+      "date": "20261120",
+      "file": "g03_20261120.json"
+    },
+    {
+      "date": "20261127",
+      "file": "g03_20261127.json"
+    },
+    {
+      "date": "20261204",
+      "file": "g03_20261204.json"
+    }
+  ]
+}

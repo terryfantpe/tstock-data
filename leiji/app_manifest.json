@@ -1,0 +1,23 @@
+{
+  "app_id": "com.terry.xiaobear.audiobook",
+  "version": 76,
+  "version_name": "v76",
+  "display_version": "v1.1.76",
+  "min_apk_version": 2,
+  "latest_apk_version": 76,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/leiji/app_bundle.zip",
+  "fallback_bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/leiji/app_bundle.zip",
+  "bundle_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@df1cc0d328f22a4ad8de85199e2c019123301410/leiji/app_bundle.zip",
+  "bundle_hash": "4fea5094f5a8b137cca284b742886f349c43e8254ea97c468ab6d797423d7b36",
+  "bundle_size": 14746193,
+  "delta_media_count": 5,
+  "changelog": "v1.1.76 (OTA #76): 2026-12-06 全平台資料即時大更新，共入庫 +43 篇 100% 雙語零缺譯新作（IG @xiaobear_english +10、@_joyfulenglish_ +1、@dingjisiwei88 +14、股市部落客 @haimajay/@stockfeel +15、YouTube @Naval哲學思辨 +3 部完整長片 359 句），全館唯一藏量突破 9 萬句達 2,696 部／90,747 句（0 缺譯），完整內含 v1.1.75 滿版零溢位編輯界面。",
+  "published_at": "2026-12-06 23:44:32",
+  "bundle_commit_sha": "df1cc0d328f22a4ad8de85199e2c019123301410",
+  "apk_release_url": "https://github.com/terryfantpe/tstock-data/releases/download/leiji-v76/LeiJi_Audiobook.apk",
+  "apk_url": "https://github.com/terryfantpe/tstock-data/releases/download/leiji-v76/LeiJi_Audiobook.apk",
+  "apk_cdn_url": "https://github.com/terryfantpe/tstock-data/releases/download/leiji-v76/LeiJi_Audiobook.apk",
+  "apk_pages_url": "",
+  "apk_hash": "e888de74866953351b9c8390f13cd97b67decd7d3f43fd2cbef93ebd09081df0",
+  "apk_size": 116748163
+}

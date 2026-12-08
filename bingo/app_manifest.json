@@ -1,0 +1,15 @@
+{
+  "version": 88,
+  "version_name": "8.8.0",
+  "min_apk_version": 1,
+  "bundle_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/bingo/app_bundle.zip",
+  "fallback_bundle_url": "https://terryfantpe.github.io/tstock-data/bingo/app_bundle.zip",
+  "bundle_hash": "a0c7a9f5af6b339b2c1e8c758b514c7dc825255c4af68c56e6de6c05f04619d6",
+  "bundle_size": 581745,
+  "bundled_files": 8,
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/bingo/bingo_wuxing_v2.apk",
+  "apk_hash": "c2ba9e8890c565398b50c2327e097efc7ff5c019bfc60d9b9d12ceb6199bdcbc",
+  "apk_size": 18832871,
+  "published_at": "2026-12-03T21:33:36+08:00",
+  "release_notes": "V8.8.0 極簡會中獎版：徹底簡化介面，不重疊全覆蓋直出注單（大樂透8注22%、539 7注67.5%、威力彩廣域二區全包8注76%、BINGO 13注97.2%領獎）＋近20期真金白銀對獎表（47,999期同步至12/03）"
+}

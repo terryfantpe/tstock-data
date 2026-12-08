@@ -1,0 +1,22 @@
+{
+  "app_id": "com.terry.omniplay",
+  "version": 38,
+  "version_name": "v38",
+  "display_version": "v0.1.38",
+  "min_apk_version": 30,
+  "latest_apk_version": 38,
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/videoplayer/app_bundle.zip",
+  "bundle_cdn_url": "https://cdn.jsdelivr.net/gh/terryfantpe/tstock-data@f791fda0818d740c2fb218ec9e7c267e8829a9e2/videoplayer/app_bundle.zip",
+  "bundle_hash": "36dd0264f42808e92a9fb7c21b21bf8b68f625cecf0d42d7d98eb5186f490775",
+  "bundle_size": 152720,
+  "delta_media_count": 0,
+  "changelog": "v0.1.38 — 剪輯編輯工作室零溢位滿版重構：根除頂部工具列橫向推擠確保「✂️ 剪輯儲存」永遠置頂可見、合併播放與縮放微調列省下 40px 高度、防誤觸大尺寸四格 (-0.1 / -0.01 / +0.01 / +0.1) 雙手同調面板、橫屏單列超緊湊自適應排版與 --vp-ws-actual-h 動態預覽舞台 1:1 對齊",
+  "published_at": "2026-12-06 23:41:43",
+  "bundle_commit_sha": "f791fda0818d740c2fb218ec9e7c267e8829a9e2",
+  "apk_commit_sha": "c422704654af92c40e7dfa23265405cbfa1f89cd",
+  "apk_cdn_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/c422704654af92c40e7dfa23265405cbfa1f89cd/videoplayer/Videoplayer.apk",
+  "apk_url": "https://raw.githubusercontent.com/terryfantpe/tstock-data/main/videoplayer/Videoplayer.apk",
+  "apk_pages_url": "https://terryfantpe.github.io/tstock-data/videoplayer/Videoplayer.apk",
+  "apk_hash": "20853efd125bc6e0afcb6ffb30c2024bed8b9b1cb4e2afcd1d2b9b4be5964e56",
+  "apk_size": 23476156
+}

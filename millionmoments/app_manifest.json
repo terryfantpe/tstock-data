@@ -1,0 +1,15 @@
+{
+  "app_id": "com.millionmoments.album",
+  "version": 53,
+  "version_code": 1053,
+  "version_name": "1.0.53",
+  "display_version": "v1.0.53 (build 1053)",
+  "apk_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
+  "apk_cdn_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
+  "apk_pages_url": "https://github.com/terryfantpe/tstock-data/releases/download/millionmoments-v53/MillionMoments.apk",
+  "apk_hash": "0311a260394050114586a506fe8bd7a4da0d535af1bde804b704b9fbc56c958c",
+  "apk_size_bytes": 17832427,
+  "apk_size": 17832427,
+  "changelog": "v1.0.53: 徹底修復 avc1.64001F 等影片在雜誌內頁沒有縮圖或無法自動播放（點進去卻可播放）的問題——移除雜誌內頁 ClippingMediaSource 限制並升級為與全螢幕同級的三層備援（含 SurfaceView HWC 直出）、新增 MediaExtractor+MediaCodec 軟解縮圖第七層備援與亮幀即時回補快取、提高單頁同時播放影片上限並消除 3D 翻頁中途搶掛 TextureView 的干擾。",
+  "published_at": "2026-12-08 11:52:07"
+}
