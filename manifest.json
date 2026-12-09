@@ -1,14 +1,107 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08 21:31:44",
+  "generated_at": "2026-12-09 23:16:00",
   "db_source": "TSTOCK.db",
-  "latest_date": "2026-12-08",
+  "latest_date": "2026-12-09",
   "pages_url": "https://terryfantpe.github.io/tstock-data",
   "files": [
     {
+      "date": "2026-12-09",
+      "file": "market_2026-12-09.json",
+      "size": 1185271,
+      "stats": {
+        "price_count": 1953,
+        "inst_count": 744,
+        "margin_count": 2162,
+        "lending_count": 2086,
+        "lending_diff_count": 2162,
+        "day_trade_count": 1588
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "daily_2300_cloud_upload",
+          "status": "FAIL",
+          "count": 18
+        },
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "FAIL",
+          "count": 1953
+        },
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1953
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 699
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 744
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 844
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 809
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 859
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1156
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "FAIL",
+          "count": 0
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1242
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "FAIL",
+          "count": 0
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "FAIL",
+          "count": 0
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "file": "market_2026-12-08.json",
-      "size": 1314542,
+      "size": 1314703,
       "stats": {
         "price_count": 1954,
         "inst_count": 1839,
@@ -18,6 +111,18 @@
         "day_trade_count": 1612
       },
       "task_log": [
+        {
+          "market": "ALL",
+          "task": "daily_2300_cloud_upload",
+          "status": "OK",
+          "count": 43
+        },
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "OK",
+          "count": 1954
+        },
         {
           "market": "ALL",
           "task": "g01_verify",
