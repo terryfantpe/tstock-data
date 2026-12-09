@@ -1,16 +1,16 @@
 {
-  "version": 388,
-  "version_name": "v388",
-  "bundle_url": "https://terryfantpe.github.io/tstock-data/app_bundle.zip?v=388",
+  "version": 394,
+  "version_name": "v394",
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/app_bundle.zip?v=394",
   "min_app_version": 1,
-  "bundle_hash": "add40bbd92c84103ae2139693c010b6e23f91b525b6492f18985aa685e9cbf88",
+  "bundle_hash": "8d81b615af7d5ab9b3bb6705e89e5fe0b6946c174b9f8f89a26e4757f70860b4",
   "ai_db_url": "https://github.com/terryfantpe/tstock-data/releases/download/db-20261111-0940/TSTOCK_AI.DB",
   "ai_db_mtime": "2026-11-11 09:40:29",
   "ai_db_size": 115924992,
   "ai_db_tag": "db-20261111-0940",
-  "app_version": "1.0.388",
-  "bundle_size": 8052678,
-  "file_count": 192,
-  "published_at": "2026-11-25 10:48:49",
-  "changelog": "OTA v388 完整熱更新：11/23~11/24 資料補齊 ＋ V14/V15/V16 破底翻首選統一與防守續抱修正"
+  "app_version": "1.0.394",
+  "bundle_size": 10689790,
+  "file_count": 179,
+  "published_at": "2026-12-09 13:14:49",
+  "changelog": "OTA v394 完整熱更新：🐉 V18 紫金三龍軋空戰略艙 (三軌實戰引擎 + OTA 備援) ＋ V7-R ABC_ULTIMATE 升級 ＋ V13~V18 與 23:00 複盤全模式 ota_data 同步"
 }
