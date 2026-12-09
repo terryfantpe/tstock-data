@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09 23:16:00",
+  "generated_at": "2026-12-09 23:35:40",
   "db_source": "TSTOCK.db",
   "latest_date": "2026-12-09",
   "pages_url": "https://terryfantpe.github.io/tstock-data",
@@ -8,13 +8,13 @@
     {
       "date": "2026-12-09",
       "file": "market_2026-12-09.json",
-      "size": 1185271,
+      "size": 1312854,
       "stats": {
         "price_count": 1953,
-        "inst_count": 744,
-        "margin_count": 2162,
+        "inst_count": 1820,
+        "margin_count": 2226,
         "lending_count": 2086,
-        "lending_diff_count": 2162,
+        "lending_diff_count": 2226,
         "day_trade_count": 1588
       },
       "task_log": [
@@ -75,8 +75,8 @@
         {
           "market": "TSE",
           "task": "inst",
-          "status": "FAIL",
-          "count": 0
+          "status": "OK",
+          "count": 1076
         },
         {
           "market": "TSE",
@@ -87,14 +87,14 @@
         {
           "market": "TSE",
           "task": "margin",
-          "status": "FAIL",
-          "count": 0
+          "status": "OK",
+          "count": 1072
         },
         {
           "market": "TSE",
           "task": "price",
-          "status": "FAIL",
-          "count": 0
+          "status": "OK",
+          "count": 1094
         }
       ]
     },
