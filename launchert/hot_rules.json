@@ -1,6 +1,6 @@
 {
   "hot_rules_version": 1,
-  "updated_at": "2026-12-15 11:53:01",
+  "updated_at": "2026-12-15 12:12:53",
   "changelog": "v1 — 新增熱門 AI / 財經 / 交通分類關鍵字與生活脈動精選情報",
   "extra_classifier_tokens": {
     "self_made": [
@@ -76,5 +76,5 @@
       "secondary_uri": ""
     }
   ],
-  "hot_rules_sha256": "687d4474416b5434154d4fee66d26a7c4538a504d5c324652c7aed37fc809a81"
+  "hot_rules_sha256": "e926471321699c52ac3185c497218ee1fe1349b0f7ff64c404823db2e816ad9f"
 }
