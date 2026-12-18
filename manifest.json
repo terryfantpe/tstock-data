@@ -1,10 +1,91 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17 21:31:56",
+  "generated_at": "2026-12-18 21:32:07",
   "db_source": "TSTOCK.db",
-  "latest_date": "2026-12-17",
+  "latest_date": "2026-12-18",
   "pages_url": "https://terryfantpe.github.io/tstock-data",
   "files": [
+    {
+      "date": "2026-12-18",
+      "file": "market_2026-12-18.json",
+      "size": 1325924,
+      "stats": {
+        "price_count": 1978,
+        "inst_count": 1855,
+        "margin_count": 2232,
+        "lending_count": 2091,
+        "lending_diff_count": 2232,
+        "day_trade_count": 1618
+      },
+      "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_verify",
+          "status": "OK",
+          "count": 1978
+        },
+        {
+          "market": "OTC",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 728
+        },
+        {
+          "market": "OTC",
+          "task": "inst",
+          "status": "OK",
+          "count": 764
+        },
+        {
+          "market": "OTC",
+          "task": "lending",
+          "status": "OK",
+          "count": 845
+        },
+        {
+          "market": "OTC",
+          "task": "margin",
+          "status": "OK",
+          "count": 813
+        },
+        {
+          "market": "OTC",
+          "task": "price",
+          "status": "OK",
+          "count": 877
+        },
+        {
+          "market": "TSE",
+          "task": "day_trade",
+          "status": "OK",
+          "count": 1172
+        },
+        {
+          "market": "TSE",
+          "task": "inst",
+          "status": "OK",
+          "count": 1091
+        },
+        {
+          "market": "TSE",
+          "task": "lending",
+          "status": "OK",
+          "count": 1246
+        },
+        {
+          "market": "TSE",
+          "task": "margin",
+          "status": "OK",
+          "count": 1073
+        },
+        {
+          "market": "TSE",
+          "task": "price",
+          "status": "OK",
+          "count": 1101
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "file": "market_2026-12-17.json",
