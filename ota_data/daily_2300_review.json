@@ -944,10 +944,10 @@
         "4510"
       ],
       "discovered_date": "2026-11-12",
-      "eval_avg_ret_pct": -2.43,
-      "eval_hits": 256,
-      "eval_ret_sum": -621.4,
-      "eval_win_rate_pct": 40.63,
+      "eval_avg_ret_pct": -2.35,
+      "eval_hits": 255,
+      "eval_ret_sum": -599.26,
+      "eval_win_rate_pct": 40.78,
       "eval_wins": 104,
       "fish_body_ratio": 0.54,
       "formula_desc": "T日漲停 ∧ T-1非漲停 ∧ CLV>=0.95 ∧ 1.2<=量比5日<=6 ∧ T-1的ret20<=35% ∧ 資本額<=60億 ∧ 20日均量>=200張 | T+1開盤進場alpha為負，只能連板觀察不可作買訊",
@@ -955,7 +955,7 @@
       "last_iter_date": "2026-12-18",
       "mae_avg": -8.46,
       "mfe_avg": 9.91,
-      "notes": "回測180日(截至2026-11-12): 觸發2715次/175天, T+5勝率40.81%, T+1勝率40.44%, 平均-0.42%, alpha5 -0.57%, MFE 9.91%, MAE -8.46%, 魚身比0.54, T+5漲停率38.78% (基準13.14%, lift 2.95倍), 前三日集中度4.38% ‖ 滾動60日(截至2026-12-18): 觸發670次/55天, T+5勝率38.66%, T+1勝率35.97%, 平均-2.12%, alpha5 -0.44%, MFE 8.78%, MAE -10.28%, 魚身比0.46, T+5漲停率40.00% (基準14.23%, lift 2.81倍), 前三日集中度13.13% ‖ 發現日後前向T+5: 觸發256次, 勝率40.62%, 平均-2.43%, 待結算89次",
+      "notes": "回測180日(截至2026-11-12): 觸發2715次/175天, T+5勝率40.81%, T+1勝率40.44%, 平均-0.42%, alpha5 -0.57%, MFE 9.91%, MAE -8.46%, 魚身比0.54, T+5漲停率38.78% (基準13.14%, lift 2.95倍), 前三日集中度4.38% ‖ 滾動60日(截至2026-12-18): 觸發669次/55天, T+5勝率38.71%, T+1勝率36.02%, 平均-2.09%, alpha5 -0.43%, MFE 8.79%, MAE -10.26%, 魚身比0.46, T+5漲停率40.06% (基準14.23%, lift 2.81倍), 前三日集中度13.15% ‖ 發現日後前向T+5: 觸發255次, 勝率40.78%, 平均-2.35%, 待結算89次",
       "observe_days": 26,
       "params": {
         "entry_open": true,
@@ -983,36 +983,36 @@
           },
           "note": "回測180日(截至2026-11-12): 觸發2715次/175天, T+5勝率40.81%, T+1勝率40.44%, 平均-0.42%, alpha5 -0.57%, MFE 9.91%, MAE -8.46%, 魚身比0.54, T+5漲停率38.78% (基準13.14%, lift 2.95倍), 前三日集中度4.38%",
           "roll120": {
-            "alpha5_pct": -1.03,
-            "avg_ret5_pct": -2.37,
+            "alpha5_pct": -1.02,
+            "avg_ret5_pct": -2.35,
             "base_lu5_rate_pct": 12.52,
             "days": 114,
             "fish01": 0.47,
-            "lift_lu5": 2.91,
-            "lu5_rate_pct": 36.45,
-            "mae_pct": -9.68,
-            "mfe_pct": 8.65,
-            "n": 1421,
+            "lift_lu5": 2.92,
+            "lu5_rate_pct": 36.5,
+            "mae_pct": -9.67,
+            "mfe_pct": 8.66,
+            "n": 1419,
             "pending": 89,
-            "top3_day_conc_pct": 8.23,
-            "win1_pct": 36.03,
-            "win5_pct": 36.17
+            "top3_day_conc_pct": 8.17,
+            "win1_pct": 36.08,
+            "win5_pct": 36.22
           },
           "roll60": {
-            "alpha5_pct": -0.44,
-            "avg_ret5_pct": -2.12,
+            "alpha5_pct": -0.43,
+            "avg_ret5_pct": -2.09,
             "base_lu5_rate_pct": 14.23,
             "days": 55,
             "fish01": 0.46,
             "lift_lu5": 2.81,
-            "lu5_rate_pct": 40.0,
-            "mae_pct": -10.28,
-            "mfe_pct": 8.78,
-            "n": 670,
+            "lu5_rate_pct": 40.06,
+            "mae_pct": -10.26,
+            "mfe_pct": 8.79,
+            "n": 669,
             "pending": 89,
-            "top3_day_conc_pct": 13.13,
-            "win1_pct": 35.97,
-            "win5_pct": 38.66
+            "top3_day_conc_pct": 13.15,
+            "win1_pct": 36.02,
+            "win5_pct": 38.71
           },
           "roll_asof": "2026-12-18",
           "strike_date": "",
@@ -2099,20 +2099,6 @@
       ]
     },
     {
-      "chg_pct": -0.24,
-      "close": 817.0,
-      "name": "鈊象",
-      "note": "👑 皇冠神選組·超皇冠1A [EW 93.33% · 魚身51.07% · 飆股93.33%] (👑超皇冠1A#1 ✕ ⚡OrbitC·V7R#1 ✕ ⚡V7R共振#1 ✕ 🏰PG…",
-      "score": 8.5,
-      "sector": "文化創意業",
-      "stock_id": "3293",
-      "tags": [
-        "V14",
-        "V15",
-        "V8共識"
-      ]
-    },
-    {
       "chg_pct": 1.39,
       "close": 292.0,
       "name": "復盛應用",
@@ -2190,13 +2176,40 @@
         "V14",
         "V15"
       ]
+    },
+    {
+      "chg_pct": 0.0,
+      "close": 58.7,
+      "name": "陽明",
+      "note": "💎 皇冠神選組·大戶狙擊1B [V14.31 EW 87.10% · 魚身49.57% · PF 7.63x] (🚀轉折破箱領頭羊#6 ✕ 👑四線神標V11箱頂 ✕ ⚡RS_Alp…",
+      "score": 6.5,
+      "sector": "航運業",
+      "stock_id": "2609",
+      "tags": [
+        "V14",
+        "V15"
+      ]
     }
   ],
-  "focus_summary": "2026-12-18 重點股 10 檔：2027大成鋼、2317鴻海、3005神基、3293鈊象、6670復盛應用 等",
+  "focus_summary": "2026-12-18 重點股 10 檔：2027大成鋼、2317鴻海、3005神基、6670復盛應用、1319東陽 等",
   "from_cache": true,
-  "generated_at": "2026-12-18 23:00:13",
+  "generated_at": "2026-12-19 17:10:52",
   "has_report": true,
   "history": [
+    {
+      "action": "EVAL",
+      "avg_ret": -2.35,
+      "created_at": "2026-12-19 17:10:52",
+      "eval_hits": 255,
+      "id": 155,
+      "new_status": "OBSERVING",
+      "prev_status": "OBSERVING",
+      "rationale": "前向評分更新: 結算255次/勝104次, 勝率40.78%, 平均-2.35%, 待結算89次 | 滾動60D n=669 alpha5 -0.43%",
+      "rule_id": "R3_FirstBoardRelay",
+      "rule_name": "首板接力 (二板觀察)",
+      "run_date": "2026-12-18",
+      "win_rate": 40.78
+    },
     {
       "action": "EVAL",
       "avg_ret": 3.53,
@@ -2238,20 +2251,6 @@
       "rule_name": "族群漲停>=3 補漲",
       "run_date": "2026-12-18",
       "win_rate": 26.24
-    },
-    {
-      "action": "EVAL",
-      "avg_ret": -2.43,
-      "created_at": "2026-12-18 23:00:13",
-      "eval_hits": 256,
-      "id": 151,
-      "new_status": "OBSERVING",
-      "prev_status": "OBSERVING",
-      "rationale": "前向評分更新: 結算256次/勝104次, 勝率40.62%, 平均-2.43%, 待結算89次 | 滾動60D n=670 alpha5 -0.44%",
-      "rule_id": "R3_FirstBoardRelay",
-      "rule_name": "首板接力 (二板觀察)",
-      "run_date": "2026-12-18",
-      "win_rate": 40.63
     },
     {
       "action": "EVAL",
@@ -3332,7 +3331,7 @@
     {
       "archetype": "帶量突破前夜",
       "archetype_code": "BREAKOUT_EVE",
-      "cap_yi": 8.34,
+      "cap_yi": 8.37,
       "captured": false,
       "captured_by": [],
       "chg_pct": 9.98,
@@ -3342,7 +3341,7 @@
         "box20_pct": 48.78,
         "breadth_dn20": 0.49,
         "brk20_pct": 4.05,
-        "cap_yi": 8.34,
+        "cap_yi": 8.37,
         "chg1_pct": 9.89,
         "close": 82.2,
         "clv": 1.0,
@@ -3372,10 +3371,10 @@
       "hit_on_t_by": [],
       "locked": true,
       "matched_rules": [],
-      "miss_reason": "20日漲幅+28.84% >25% 過熱，被 V6/V9 過熱閘排除 (V6 chg20>50、V9 chg20>45 直接跳過)；資本額8.34億 <20億小型股，雷達樣本偏大型股",
+      "miss_reason": "20日漲幅+28.84% >25% 過熱，被 V6/V9 過熱閘排除 (V6 chg20>50、V9 chg20>45 直接跳過)；資本額8.37億 <20億小型股，雷達樣本偏大型股",
       "miss_reasons": [
         "20日漲幅+28.84% >25% 過熱，被 V6/V9 過熱閘排除 (V6 chg20>50、V9 chg20>45 直接跳過)",
-        "資本額8.34億 <20億小型股，雷達樣本偏大型股"
+        "資本額8.37億 <20億小型股，雷達樣本偏大型股"
       ],
       "name": "和椿",
       "primary_blocker": "20日漲幅+28.84% >25% 過熱，被 V6/V9 過熱閘排除 (V6 chg20>50、V9 chg20>45 直接跳過)",
@@ -3447,7 +3446,7 @@
     {
       "archetype": "法人暗中吃貨",
       "archetype_code": "INST_ACCUM",
-      "cap_yi": 22.74,
+      "cap_yi": 22.93,
       "captured": false,
       "captured_by": [],
       "chg_pct": 9.97,
@@ -3457,7 +3456,7 @@
         "box20_pct": 78.38,
         "breadth_dn20": 0.49,
         "brk20_pct": -8.84,
-        "cap_yi": 22.74,
+        "cap_yi": 22.93,
         "chg1_pct": 9.73,
         "close": 180.5,
         "clv": 1.0,
@@ -3471,7 +3470,7 @@
         "ma60_dist_pct": 7.96,
         "ma_spread_pct": 7.56,
         "margin3_lots": 370.0,
-        "mb5_pct": -1.14,
+        "mb5_pct": -1.13,
         "near_high20_pct": -8.84,
         "prev_is_lu": 0.0,
         "prev_ret20_pct": 16.25,
@@ -5214,7 +5213,9 @@
         "vol_ratio20": 0.75,
         "vol_ratio5": 1.26
       },
-      "hit_on_t_by": [],
+      "hit_on_t_by": [
+        "V8"
+      ],
       "locked": false,
       "matched_rules": [],
       "miss_reason": "20日漲幅+61.21% >25% 過熱，被 V6/V9 過熱閘排除 (V6 chg20>50、V9 chg20>45 直接跳過)；資本額14.66億 <20億小型股，雷達樣本偏大型股",
@@ -5624,5 +5625,5 @@
       }
     ]
   },
-  "trigger_source": "scheduler_2300"
+  "trigger_source": "catchup_sync"
 }
