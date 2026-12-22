@@ -1,16 +1,16 @@
 {
-  "version": 395,
-  "version_name": "v395",
-  "bundle_url": "https://terryfantpe.github.io/tstock-data/app_bundle.zip?v=395",
+  "version": 396,
+  "version_name": "v396",
+  "bundle_url": "https://terryfantpe.github.io/tstock-data/app_bundle.zip?v=396",
   "min_app_version": 1,
-  "bundle_hash": "6fc529de76600cc542b5083713b7f79e6f10ea5f0def0e1b241277467600d814",
+  "bundle_hash": "2658bed2a733ca7a3d9970273942e3238bc0a0f4541e719a82456ecf2b48c9ad",
   "ai_db_url": "https://github.com/terryfantpe/tstock-data/releases/download/db-20261222-1955/TSTOCK_AI.DB",
   "ai_db_mtime": "2026-12-22 19:55:51",
   "ai_db_size": 113717248,
   "ai_db_tag": "db-20261222-1955",
-  "app_version": "1.0.395",
-  "bundle_size": 15304206,
-  "file_count": 177,
-  "published_at": "2026-12-22 16:06:53",
-  "changelog": "OTA v395：V14 法人 30D/90D 淨加碼與 20D/60D OLS 斜率 Top15 四模式上線 ＋ V15 三大全景圖還原 ＋ 魚身比重新計算與六大枷鎖法醫審計 ＋ AI DB 同步 2026-12-21"
+  "app_version": "1.0.396",
+  "bundle_size": 15342966,
+  "file_count": 181,
+  "published_at": "2026-12-22 20:00:00",
+  "changelog": "OTA v396 完整熱更新：🐉 V18 紫金三龍軋空戰略艙 (三軌實戰引擎 + OTA 備援) ＋ V7-R ABC_ULTIMATE 升級 ＋ V13~V18 與 23:00 複盤全模式 ota_data 同步"
 }
