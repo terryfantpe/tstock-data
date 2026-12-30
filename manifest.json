@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-30 21:32:57",
+  "generated_at": "2026-12-30 21:43:27",
   "db_source": "TSTOCK.db",
   "latest_date": "2026-12-30",
   "pages_url": "https://terryfantpe.github.io/tstock-data",
@@ -8,16 +8,22 @@
     {
       "date": "2026-12-30",
       "file": "market_2026-12-30.json",
-      "size": 1245060,
+      "size": 1310831,
       "stats": {
         "price_count": 1951,
-        "inst_count": 1128,
+        "inst_count": 1785,
         "margin_count": 2231,
         "lending_count": 2095,
         "lending_diff_count": 2231,
         "day_trade_count": 1546
       },
       "task_log": [
+        {
+          "market": "ALL",
+          "task": "g01_cloud_upload",
+          "status": "FAIL",
+          "count": 1951
+        },
         {
           "market": "ALL",
           "task": "g01_verify",
@@ -34,7 +40,7 @@
           "market": "OTC",
           "task": "inst",
           "status": "OK",
-          "count": 84
+          "count": 741
         },
         {
           "market": "OTC",
