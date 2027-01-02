@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04｜消保官協商攻防注意事項、反擊話術 ＆ 漏水復工驗收把關表</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #172033;
+    --border: #2e3f5c;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --danger: #f87171;
+    --success: #34d399;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 60px;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  .topnav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(11, 17, 32, 0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border); padding: 10px 18px;
+  }
+  .topnav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .nav-link {
+    text-decoration: none; color: var(--muted); font-size: 0.88rem; font-weight: 600;
+    padding: 7px 13px; border-radius: 8px; border: 1px solid transparent; transition: all 0.15s;
+  }
+  .nav-link:hover { color: #fff; border-color: var(--border); background: var(--card); }
+  .nav-link.active { color: #0b1120; background: var(--gold); border-color: var(--gold); }
+  .container { max-width: 1180px; margin: 24px auto 0; padding: 0 18px; }
+  .section {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px; margin-bottom: 22px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.52rem; color: #fff; }
+  h2 {
+    margin: 0 0 16px; font-size: 1.2rem; color: var(--accent);
+    border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.91rem; }
+  th, td { border: 1px solid var(--border); padding: 11px 13px; text-align: left; vertical-align: top; }
+  th { background: #0f172a; color: var(--accent); }
+  .law-pill {
+    display: inline-block; padding: 2px 9px; border-radius: 6px; font-size: 0.8rem; font-weight: 700;
+    background: rgba(251,191,36,0.16); color: var(--gold); border: 1px solid rgba(251,191,36,0.35);
+    margin-bottom: 4px;
+  }
+  .check-list { list-style: none; padding: 0; margin: 0; }
+  .check-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 12px 14px; border-radius: 10px; background: #0f172a;
+    border: 1px solid var(--border); margin-bottom: 9px; cursor: pointer;
+  }
+  .check-list li.done { border-color: rgba(52,211,153,0.45); background: rgba(52,211,153,0.06); }
+  .check-list input[type="checkbox"] {
+    width: 19px; height: 19px; margin-top: 3px; accent-color: var(--success); cursor: pointer;
+  }
+  .btn-print {
+    cursor: pointer; background: var(--gold); color: #0b1120; border: none;
+    padding: 9px 16px; border-radius: 8px; font-weight: 700; font-size: 0.92rem;
+  }
+  pre.clause {
+    background: #0f172a; border: 1px solid var(--border); border-radius: 10px;
+    padding: 15px; white-space: pre-wrap; font-family: inherit; font-size: 0.92rem; color: #e2e8f0;
+  }
+  @media print {
+    body { background: #fff !important; color: #000 !important; padding: 0; }
+    .topnav, .no-print { display: none !important; }
+    .container { max-width: 100%; margin: 0; padding: 0; }
+    .section, .check-list li, pre.clause { background: #fff !important; color: #000 !important; border-color: #888 !important; }
+    h1, h2, th, td, strong, div { color: #000 !important; }
+    th { background: #f1f5f9 !important; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="nav-link" href="index.html">🏠 00 總索引戰情中心</a>
+    <a class="nav-link" href="01-appeal.html">📝 01 消保會線上申訴範本 (600/400字)</a>
+    <a class="nav-link" href="02-notice.html">📨 02 LINE與存證信函催告產生器</a>
+    <a class="nav-link" href="03-evidence-pdf.html">📎 03 上傳專用PDF附件＆照片排版器</a>
+    <a class="nav-link active" href="04-playbook.html">⚖️ 04 協商攻防注意事項＆驗收把關表</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="section" style="border-left:5px solid var(--purple);">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <h1>⚖️ 消保官協商實戰攻防話術、注意事項 ＆ 漏水復工驗收 10 項把關表</h1>
+        <p style="margin:0;color:var(--muted);font-size:0.93rem;">
+          開消保官協調會時可直接印出本頁帶在身上，逐條反擊設計師與工班的卸責話術，並在復工驗收時嚴格把關不讓對方假修過關。
+        </p>
+      </div>
+      <button class="btn-print no-print" onclick="window.print()">🖨️ 列印攻防小抄＆驗收表</button>
+    </div>
+  </div>
+
+  <!-- 一、消保官協調會：設計師5大卸責話術 vs 屋主標準反擊金句 -->
+  <div class="section">
+    <h2>🥊 一、消保官協商現場：設計師常見 5 大卸責話術 vs 屋主一擊必殺反擊金句</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:32%;">設計師／工班常見狡辯話術</th>
+          <th style="width:68%;">屋主在消保官面前的標準法律反擊話術</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>話術 1：</strong><br>「這是水電工班跟油漆工班在爭是誰的問題，工班不認帳我也沒辦法啊！」</td>
+          <td>
+            <span class="law-pill">民法第 224 條（履行輔助人責任）</span><br>
+            「報告消保官，我的裝潢合約跟工程款都是簽給設計師、匯給設計師。依《民法》第 224 條，工班是設計師請的履行輔助人，工班的施工過失在法律上等同設計師本人的過失！設計師跟工班誰賠誰是他們內部關係，對屋主而言設計師必須負 100% 完全責任，不能拿工班互推拖延我。」
+          </td>
+        </tr>
+        <tr>
+          <td><strong>話術 2：</strong><br>「那只是最近天氣潮濕、油漆批土沒乾透才起泡泡，我請油漆師傅刮掉重刷一層就好了！」</td>
+          <td>
+            <span class="law-pill">工程科學證據 ＋ 拒絕表面假修</span><br>
+            「請消保官看這段現場影片，油漆是<strong>吸水鼓起水泡並大面積剝落、按壓有水份滲出</strong>，明顯是底層給排水管線或防水層滲漏！如果不抓出漏水源頭斷水、做打壓／試水測試並等牆體除濕乾燥，只刮掉表面重刷油漆不到一個月又會爆水泡，我絕不接受沒有抓出水源的表面補漆。」
+          </td>
+        </tr>
+        <tr>
+          <td><strong>話術 3：</strong><br>「屋主尾款都扣著不付，要先結清尾款我們才願意派工去修、開保固書！」</td>
+          <td>
+            <span class="law-pill">民法第 508 條 ＋ 第 264 條同時履行抗辯權</span><br>
+            「本件工程<strong>尚未完工驗收</strong>！依《民法》第 508 條未驗收前毀損風險由承攬人負擔；且工程有重大漏水瑕疵未修妥前，我依《民法》第 264 條行使『同時履行抗辯權』暫停給付驗收尾款完全合法，必須等漏水徹底根治並通過試水驗收合格，才具備付尾款條件。」
+          </td>
+        </tr>
+        <tr>
+          <td><strong>話術 4：</strong><br>「這棟房子本來屋齡就舊，可能是原本老牆壁或外牆漏水，不關我們裝潢的事！」</td>
+          <td>
+            <span class="law-pill">報價單承攬範圍 ＋ 專業注意義務</span><br>
+            「第一，開工前牆面並無此漏水起泡現象，是裝潢配管／泥作防水施作後才在未驗收前爆出大量水泡；第二，報價單內包含水電管線更新、防水泥作與油漆基底處理，設計師收了專業設計監工與工程費，施工前本就有檢測基底與確保防水試水合格之義務，不能事後推給屋齡。」
+          </td>
+        </tr>
+        <tr>
+          <td><strong>話術 5：</strong><br>（設計師態度強硬擺爛、拒絕退讓或無照統包）</td>
+          <td>
+            <span class="law-pill">建築法第 77-2 條 ＆ 第 95-1 條（合法室裝資格查核）</span><br>
+            ※ 先上「內政部國土管理署室內裝修業登記查詢」查明，若對方無牌照，在會議上平靜向消保官提問：<br>
+            「另外想請教消保官，相對人承攬本件室內裝修設計與施工工程，是否領有內政部合法『室內裝修業登記證』及依規辦理室裝審查？」（切記私下勿用檢舉勒索對方，於官方調解會向消保官確認業者法定資格完全正當！）
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 二、6 大必知程序注意事項 -->
+  <div class="section">
+    <h2>📌 二、消保官申訴全流程 6 大關鍵注意事項</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:26%;">注意事項主題</th>
+          <th style="width:74%;">實務操作要點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 切勿未催告就自行找人敲牆</strong></td>
+          <td>依<strong>最高法院 106 年度第 5 次民事庭會議決議</strong>，未依《民法》第 493 條先定期限催告原承攬人修補就自行僱工拆除重做，將喪失修補費求償權！務必先發【02 催告函】等 7~14 日期滿對方不修，再自行找第三方進場（進場前先全景錄影＋請新廠商開立寫明原瑕疵原因的估價單）。</td>
+        </tr>
+        <tr>
+          <td><strong>2. 盯緊「第一次 15 天」轉「第二次申訴」</strong></td>
+          <td>第一次線上申訴只是市政府發公文限業者 <strong>15 日內</strong>自行跟您處理（不會開會）。只要滿 15 天設計師還在拖，<strong>第 16 天立刻登入消保會網站點選「第二次申訴」</strong>，才會由<strong>消保官親自發函召開協商會議</strong>！</td>
+        </tr>
+        <tr>
+          <td><strong>3. 先找外部「紅外線科技抓漏」開檢測估價單</strong></td>
+          <td>出席消保官協商前，強烈建議花小額檢測費請獨立「科技抓漏公司（紅外線熱顯像儀／水分計／內視鏡）」做<strong>非破壞性檢測並開立修復估價單</strong>。一來立刻知道是哪條管線漏、二來協商時求償金額有憑有據！</td>
+        </tr>
+        <tr>
+          <td><strong>4. 決定「要他修」還是「扣款解約自己找人修」</strong></td>
+          <td>若設計師與工班技術極差、毫無誠信，勉強讓他們修往往只是打針灌膠撐過驗收。只要已逾越您催告的 14 天期限，您就有權主張<strong>「拒絕原工班再進場，改按現況結算減價（扣除未完工程與第三方抓漏修復費），退還溢付款後終止合約」</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>5. 調解成立筆錄必寫「強制執行＆視為全部到期」</strong></td>
+          <td>若走「消費爭議調解委員會」達成退費或限期修復協議，調解書送法院核定後<strong>效力等同確定判決</strong>。若對方分期退款，務必載明：<em>「如有一期未依限履行，視為全部到期，申訴人得逕執本調解書聲請強制執行。」</em></td>
+        </tr>
+        <tr>
+          <td><strong>6. 萬一業者惡意缺席不到場的下一步</strong></td>
+          <td>消保官無強制拘提權，若設計師惡意缺席導致協商／調解不成立，請<strong>當場領取「調解不成立證明書」</strong>，手上的尾款直接依法扣抵修復費，不足部分憑該證明書與抓漏估價單向法院提起民事簡易／小額訴訟。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 三、復工驗收防假修 10 項把關檢核表 -->
+  <div class="section">
+    <h2>🛡️ 三、若設計師同意修復：正式驗收付尾款前必勾選的「10 項防假修把關表」</h2>
+    <p style="margin-top:0;color:var(--muted);font-size:0.9rem;">（勾選狀態會自動記錄於瀏覽器，全部打勾通過前，切勿簽署驗收單或支付尾款！）</p>
+    <ul class="check-list">
+      <li onclick="tog(0)"><input type="checkbox" id="v-0" onclick="event.stopPropagation();tog(0)"><div><strong>1. 明確找出並拍下「真實漏水源頭」：</strong>設計師須當場或錄影證明漏水點（如哪一段冷熱給水管接頭、哪一條冷氣排水管、或哪一面浴室防水層／窗框滲水），拒絕原因不明就封牆。</div></li>
+      <li onclick="tog(1)"><input type="checkbox" id="v-1" onclick="event.stopPropagation();tog(1)"><div><strong>2. 給水管線通過「水壓打壓測試」：</strong>若屬給水管漏水，修復後須以試壓泵加壓測試（通常 6~8 kg/cm² 維持 30~60 分鐘以上壓力表完全不掉壓）並拍照存證。</div></li>
+      <li onclick="tog(2)"><input type="checkbox" id="v-2" onclick="event.stopPropagation();tog(2)"><div><strong>3. 防水層／排水／窗框通過「48～72 小時試水測試」：</strong>若屬浴室防水或窗框外牆漏水，重做防水後必須蓄水／持續沖水測試 48～72 小時，確認背面牆體與樓下天花板完全無滲水。</div></li>
+      <li onclick="tog(3)"><input type="checkbox" id="v-3" onclick="event.stopPropagation();tog(3)"><div><strong>4. 全區刮除受潮劣化的舊油漆與發粉批土層：</strong>凡吸過水起泡區域，必須整面刮除至堅實水泥底層（或更換受潮板材），絕不可只局部刮掉水泡處補土。</div></li>
+      <li onclick="tog(4)"><input type="checkbox" id="v-4" onclick="event.stopPropagation();tog(4)"><div><strong>5. 牆體徹底除濕乾燥（含水率達標）才准重新批土上漆：</strong>斷水後必須開工業除濕機／通風乾燥數日，以牆體水分計測量含水率降至標準（一般低於 12%~15%）後才能重新施作底漆與面漆，否則必再起水泡！</div></li>
+      <li onclick="tog(5)"><input type="checkbox" id="v-5" onclick="event.stopPropagation();tog(5)"><div><strong>6. 泡水受潮的輕隔間板材／天花板無償拆換：</strong>吸飽水的矽酸鈣板、石膏板或角材強度會受損發霉，須整塊換新，不可直接上漆掩蓋。</div></li>
+      <li onclick="tog(6)"><input type="checkbox" id="v-6" onclick="event.stopPropagation();tog(6)"><div><strong>7. 周邊受波及的木作櫃體、系統櫃背板、木地板與踢腳板檢查換新：</strong>逐一打開緊鄰漏水牆面的櫃體內部與踢腳板檢查有無發黑、膨脹、霉味，受損部分全數無償更換。</div></li>
+      <li onclick="tog(7)"><input type="checkbox" id="v-7" onclick="event.stopPropagation();tog(7)"><div><strong>8. 漏水牆面上的插座／開關迴路絕緣安全檢測：</strong>水份若曾流經暗管線盒，須由水電確認電線絕緣正常、漏電斷路器不跳脫、無生鏽短路隱患。</div></li>
+      <li onclick="tog(8)"><input type="checkbox" id="v-8" onclick="event.stopPropagation();tog(8)"><div><strong>9. 重新上漆後靜置觀察至少 7～14 天無再鼓泡或色差水痕：</strong>油漆完工後勿當天簽驗收，開水與開冷氣正常運轉觀察 7～14 天確認表面完全平整乾燥無水泡。</div></li>
+      <li onclick="tog(9)"><input type="checkbox" id="v-9" onclick="event.stopPropagation();tog(9)"><div><strong>10. 簽署「漏水專案延長保固切結書」（至少保固 2～3 年）才付尾款：</strong>要求設計公司蓋公司大小章出具下方書面保固條款，才辦理正式驗收與結算尾款。</div></li>
+    </ul>
+
+    <h3 style="margin-top:20px;color:var(--gold);">📜 驗收單必加註之「漏水修復專案保固條款」文字範本</h3>
+    <pre class="clause">【漏水瑕疵修復驗收暨專案保固特別約定條款】
+承攬人（＿＿＿＿＿＿＿＿＿＿）茲保證就本案位於＿＿＿＿＿＿＿＿＿＿裝潢工程前於未驗收期間發生之漏水及油漆吸水起泡脫落瑕疵，已澈底查明漏水源頭並完成根治修復及受潮建材更新。自雙方正式簽署本驗收單之日起，承攬人就全部工程提供＿＿年保固，其中針對「防水及本次漏水修復相關管線與牆面／天花板區域」特別提供【三】年專案保固（自民國116年＿＿月＿＿日起至119年＿＿月＿＿日止）。保固期間內如再度發生滲漏水、壁面潮濕、油漆起水泡剝落或壁癌情形，承攬人應於接獲屋主通知後7日內無償進場根治修復，並全額負責賠償因此波及損壞之木作、家具、地板及裝修損失；倘逾期未修妥，屋主得逕行委請第三人修復，一切費用概由承攬人無條件全額負擔。</pre>
+  </div>
+</div>
+
+<script>
+const VKEY = 'sister_house_verify_10_v1';
+function loadV() {
+  try {
+    const s = JSON.parse(localStorage.getItem(VKEY) || '{}');
+    for (let i = 0; i < 10; i++) {
+      const el = document.getElementById('v-' + i);
+      if (el) {
+        el.checked = !!s[i];
+        el.parentElement.classList.toggle('done', !!s[i]);
+      }
+    }
+  } catch (e) {}
+}
+function tog(i) {
+  const el = document.getElementById('v-' + i);
+  if (event.target !== el) el.checked = !el.checked;
+  el.parentElement.classList.toggle('done', el.checked);
+  try {
+    const s = JSON.parse(localStorage.getItem(VKEY) || '{}');
+    s[i] = el.checked;
+    localStorage.setItem(VKEY, JSON.stringify(s));
+  } catch (e) {}
+}
+loadV();
+</script>
+</body>
+</html>

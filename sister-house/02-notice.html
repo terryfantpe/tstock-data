@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02｜民法第493條 LINE 正式催告文 ＆ 郵局存證信函產生器</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #172033;
+    --border: #2e3f5c;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --danger: #f87171;
+    --success: #34d399;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 60px;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  .topnav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(11, 17, 32, 0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border); padding: 10px 18px;
+  }
+  .topnav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .nav-link {
+    text-decoration: none; color: var(--muted); font-size: 0.88rem; font-weight: 600;
+    padding: 7px 13px; border-radius: 8px; border: 1px solid transparent; transition: all 0.15s;
+  }
+  .nav-link:hover { color: #fff; border-color: var(--border); background: var(--card); }
+  .nav-link.active { color: #0b1120; background: var(--gold); border-color: var(--gold); }
+  .container { max-width: 1180px; margin: 24px auto 0; padding: 0 18px; }
+  .section {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px; margin-bottom: 22px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.55rem; color: #fff; }
+  h2 {
+    margin: 0 0 16px; font-size: 1.2rem; color: var(--accent);
+    border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  .warn-banner {
+    background: rgba(248,113,113,0.09); border: 1px solid rgba(248,113,113,0.35);
+    border-left: 4px solid var(--danger); border-radius: 10px; padding: 14px 18px; margin-bottom: 18px; font-size: 0.92rem;
+  }
+  .form-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;
+  }
+  .field label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+  .field input {
+    width: 100%; padding: 8px 11px; border-radius: 8px;
+    border: 1px solid var(--border); background: #0b1120; color: #fff; font-size: 0.9rem;
+  }
+  .field input:focus { outline: none; border-color: var(--accent); }
+  .btn {
+    cursor: pointer; border: 1px solid var(--border); background: #0f172a; color: var(--text);
+    padding: 8px 15px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; transition: all 0.15s;
+  }
+  .btn-copy {
+    background: rgba(52,211,153,0.16); color: var(--success); border: 1px solid rgba(52,211,153,0.45);
+  }
+  .btn-copy:hover { background: rgba(52,211,153,0.3); color: #fff; }
+  .btn-print {
+    background: var(--gold); color: #0b1120; border-color: var(--gold); font-weight: 700;
+  }
+  .btn-print:hover { background: #fde68a; }
+  textarea {
+    width: 100%; background: #0b1120; color: #f8fafc; border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; font-family: inherit; font-size: 0.93rem; line-height: 1.68;
+  }
+  /* 存證信函列印紙張樣式 */
+  .legal-paper {
+    background: #ffffff;
+    color: #111827;
+    border-radius: 10px;
+    padding: 28px 32px;
+    font-family: "DFKai-SB", "BiauKai", "PMingLiU", "Microsoft JhengHei", serif;
+    line-height: 1.9;
+    border: 2px solid #475569;
+  }
+  .legal-paper h3 {
+    text-align: center; font-size: 1.45rem; letter-spacing: 6px;
+    margin: 0 0 18px; color: #000; border-bottom: 2px solid #000; padding-bottom: 8px;
+  }
+  .party-box {
+    border: 1px solid #000; padding: 12px 16px; margin-bottom: 18px; font-size: 0.96rem; line-height: 1.75;
+  }
+  .legal-body {
+    font-size: 1.05rem; text-align: justify; white-space: pre-wrap;
+    border: 1px solid #000; padding: 18px 20px; min-height: 260px;
+  }
+  .legal-footer {
+    margin-top: 16px; display: flex; justify-content: space-between; font-size: 0.95rem;
+  }
+  .toast {
+    position: fixed; bottom: 24px; right: 24px;
+    background: #065f46; color: #ecfdf5; border: 1px solid #34d399;
+    padding: 10px 18px; border-radius: 10px; font-weight: 600;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s;
+  }
+  .toast.show { opacity: 1; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .topnav, .no-print { display: none !important; }
+    .container { max-width: 100%; margin: 0; padding: 0; }
+    .section.print-target { border: none; padding: 0; background: #fff; margin: 0; }
+    .legal-paper { border: none; padding: 10mm 12mm; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="nav-link" href="index.html">🏠 00 總索引戰情中心</a>
+    <a class="nav-link" href="01-appeal.html">📝 01 消保會線上申訴範本 (600/400字)</a>
+    <a class="nav-link active" href="02-notice.html">📨 02 LINE與存證信函催告產生器</a>
+    <a class="nav-link" href="03-evidence-pdf.html">📎 03 上傳專用PDF附件＆照片排版器</a>
+    <a class="nav-link" href="04-playbook.html">⚖️ 04 協商攻防注意事項＆驗收把關表</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="section no-print" style="border-left:5px solid var(--accent);">
+    <h1>📨 《民法》第 493 條「封殺互推＋限期根治漏水」催告函產生器</h1>
+    <div class="warn-banner" style="margin-top:12px;margin-bottom:0;">
+      <strong>🚨 為什麼今天一定要先發這封催告通知？</strong><br>
+      依據<strong>最高法院 106 年度第 5 次民事庭會議決議</strong>，屋主若未先依《民法》第 493 條定「相當期限」正式催告原承攬人修補，就直接找別家工班敲牆重做，事後向原設計師請求賠償修補費會面臨敗訴風險！發完這封信，一旦過了 7～14 天他們還在互推擺爛，您就有 100% 合法權利拒絕他們進場、另請專業抓漏修繕並向設計師全額求償！
+    </div>
+  </div>
+
+  <!-- 資料輸入區 -->
+  <div class="section no-print">
+    <h2>⚡ 一、輸入案件資料（下方 LINE 催告文與郵局存證信函會即時同步更新）</h2>
+    <div class="form-grid">
+      <div class="field"><label>屋主（寄件人）姓名</label><input id="c-owner" oninput="renderAll()" placeholder="例：陳○○"></div>
+      <div class="field"><label>屋主聯絡／收信地址</label><input id="c-oaddr" oninput="renderAll()" placeholder="例：○○市○○區○○路○號"></div>
+      <div class="field"><label>被催告公司名稱</label><input id="c-comp" oninput="renderAll()" placeholder="例：○○室內裝修設計有限公司"></div>
+      <div class="field"><label>法定代理人／設計師姓名</label><input id="c-boss" oninput="renderAll()" placeholder="例：王○○"></div>
+      <div class="field"><label>公司登記地址（收件地址）</label><input id="c-caddr" oninput="renderAll()" placeholder="例：○○市○○區○○路○號○樓"></div>
+      <div class="field"><label>裝潢房屋地址</label><input id="c-haddr" oninput="renderAll()" placeholder="例：○○市○○區○○路○號○樓"></div>
+      <div class="field"><label>簽約日期（民國）</label><input id="c-sdate" oninput="renderAll()" placeholder="例：115年8月15日"></div>
+      <div class="field"><label>工程總價（元）</label><input id="c-total" oninput="renderAll()" placeholder="例：1,200,000"></div>
+      <div class="field"><label>已付工程款（元）</label><input id="c-paid" oninput="renderAll()" placeholder="例：960,000"></div>
+      <div class="field"><label>漏水起泡位置與現況</label><input id="c-leak" oninput="renderAll()" placeholder="例：客廳與主臥牆面嚴重滲漏吸水、油漆起大水泡並脫落"></div>
+      <div class="field"><label>限期查明水源期限（預設7日）</label><input id="c-d1" oninput="renderAll()" value="7"></div>
+      <div class="field"><label>限期徹底修妥期限（預設14日）</label><input id="c-d2" oninput="renderAll()" value="14"></div>
+    </div>
+  </div>
+
+  <!-- LINE 正式催告版 -->
+  <div class="section no-print">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+      <h2 style="margin:0;border:none;padding:0;">📱 二、LINE 群組／簡訊正式催告全文（傳送後務必截圖「日期＋已讀」）</h2>
+      <button class="btn btn-copy" onclick="copyLine()">📋 一鍵複製 LINE 催告全文</button>
+    </div>
+    <textarea id="out-line" rows="15"></textarea>
+  </div>
+
+  <!-- 郵局存證信函列印版 -->
+  <div class="section print-target">
+    <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+      <div>
+        <h2 style="margin:0;border:none;padding:0;">✉️ 三、郵局存證信函標準列印／網路交寄版（一式三份去郵局寄雙掛號）</h2>
+        <span style="font-size:0.86rem;color:var(--muted);">點擊右側按鈕可直接印出白底黑字正式格式（或於列印視窗選「另存為 PDF」），亦可複製內文貼至中華郵政網路存證信函系統。</span>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-copy" onclick="copyLetterBody()">📋 複製存證信函內文</button>
+        <button class="btn btn-print" onclick="window.print()">🖨️ 列印存證信函 ／ 另存 PDF</button>
+      </div>
+    </div>
+
+    <div class="legal-paper">
+      <h3>郵政存證信函（限期修補催告書）</h3>
+      <div class="party-box">
+        <div><strong>寄件人（定作人）：</strong><span id="p-owner"></span></div>
+        <div><strong>寄件人詳細地址：</strong><span id="p-oaddr"></span></div>
+        <hr style="border:none;border-top:1px dashed #666;margin:8px 0;">
+        <div><strong>收件人（承攬人）：</strong><span id="p-comp"></span>（法定代理人／負責人：<span id="p-boss"></span>）</div>
+        <div><strong>收件人詳細地址：</strong><span id="p-caddr"></span></div>
+      </div>
+      <div class="legal-body" id="p-body"></div>
+      <div class="legal-footer">
+        <div>中 華 民 國 116 年 1 月 ＿＿＿ 日</div>
+        <div>寄件人簽章：＿＿＿＿＿＿＿＿＿＿</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast">✅ 已複製到剪貼簿！</div>
+
+<script>
+function val(id, fallback) {
+  const v = document.getElementById(id).value.trim();
+  return v || fallback;
+}
+
+function renderAll() {
+  const owner = val('c-owner', '【屋主姓名】');
+  const oaddr = val('c-oaddr', '【屋主收信地址】');
+  const comp  = val('c-comp', '【○○室內裝修設計有限公司】');
+  const boss  = val('c-boss', '【負責人／設計師姓名】');
+  const caddr = val('c-caddr', '【設計公司登記地址】');
+  const haddr = val('c-haddr', '【裝潢房屋地址】');
+  const sdate = val('c-sdate', '115年【○】月【○】日');
+  const total = val('c-total', '【○○○,○○○】');
+  const paid  = val('c-paid', '【○○○,○○○】');
+  const leak  = val('c-leak', '【牆面及天花板嚴重滲漏吸水、油漆鼓起水泡並大面積剝落脫皮】');
+  const d1    = val('c-d1', '7');
+  const d2    = val('c-d2', '14');
+
+  const lineTxt = `【裝潢工程未驗收重大漏水瑕疵 — 限期根治修補正式催告通知】
+致 ${comp}（${boss}）：
+就本人於民國${sdate}委託貴方承攬位於${haddr}之自住房屋裝潢工程（總價新台幣${total}元，已付${paid}元），目前尚未完工驗收，現場卻已發生「${leak}」之重大漏水瑕疵，且有波及周邊裝修建材受潮損壞之虞。
+
+本人前已多次反應，貴方卻與施作工班互相推諉拖延至今未決。特此嚴正聲明並催告如下：
+一、貴方為本工程簽約承攬人，依《民法》第224條規定，工班為貴方之履行輔助人，其施工過失貴方依法須負100%完全同一責任，不得以工班互推作為拖延理由；且本案尚未驗收受領，依《民法》第508條規定一切毀損與修復風險均由貴方負擔。
+二、油漆吸水起泡係底層漏水所致，本人絕不接受「僅刮除表面水泡重刷油漆」之敷衍做法。請貴方依《民法》第493條規定，於文到${d1}日內查明漏水源頭並提出具體修復計畫，並於文到${d2}日內無償完成「漏水源頭根治修復、試水測壓確認不再滲漏、待牆體乾燥後重新批土上漆，並更換所有泡水受潮之木作／板材」。於徹底修妥驗收合格前，本人依法行使同時履行抗辯權暫停支付後續款項。
+三、倘貴方逾期仍未進場根治修妥或繼續推諉，本人將不再同意貴方進場，並立即向消保官提出申訴，同時依《民法》第493條第2項、第494條及第495條規定，另行委請專業抓漏與裝修廠商進場修復，主張減少工程報酬、退還溢付款項並全額求償第三方修復費用及逾期違約損害，特此通知存證。
+定作人（屋主）：${owner} 敬上（中華民國116年1月）`;
+
+  document.getElementById('out-line').value = lineTxt;
+
+  const letterTxt = `敬啟者：
+　　台端（即${comp}）於民國（下同）${sdate}承攬本人位於${haddr}之自住房屋室內裝潢工程，約定工程總價新台幣（下同）${total}元整，本人已依約給付工程款共計${paid}元在案，現工程尚未完工驗收。
+　　詎現場竟發生「${leak}」等重大漏水瑕疵，經本人多次催請查明處理，台端竟與下包施作工班互相推諉卸責、拖延迄今未決。按台端為本件工程承攬人，依民法第224條規定應就下包工班（履行輔助人）之施工過失負完全同一責任，不得以工班爭執為由卸責；且依民法第508條第1項規定，未經定作人驗收受領前之毀損危險概由承攬人負擔。
+　　爰依民法第493條第1項規定，特函正式催告台端於函到${d1}日內查明漏水源頭並提出具體修復方案，並於函到${d2}日內無償完成「漏水源頭根治修復、通過試水測壓確認無滲漏、待牆體徹底乾燥後重新批土上漆及更換受潮受損建材」（絕不接受僅表面刮除重刷油漆之敷衍施作）；於徹底修妥並經驗收合格前，本人依法行使同時履行抗辯權暫停給付尾款。
+　　倘台端逾期仍未根治修妥或拒絕修補，本人將不再受理台端進場，逕依民法第493條第2項規定另行委請第三人抓漏修復（必要修補費用由台端全額償還），並依民法第494條、第495條主張減少工程報酬、返還溢付款項及請求賠償一切逾期與修復損害，同時向主管機關消保官提出申訴，希勿自誤為禱。`;
+
+  document.getElementById('p-owner').textContent = owner;
+  document.getElementById('p-oaddr').textContent = oaddr;
+  document.getElementById('p-comp').textContent  = comp;
+  document.getElementById('p-boss').textContent  = boss;
+  document.getElementById('p-caddr').textContent = caddr;
+  document.getElementById('p-body').textContent  = letterTxt;
+}
+
+function showToast() {
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+function copyLine() {
+  navigator.clipboard.writeText(document.getElementById('out-line').value).then(showToast);
+}
+
+function copyLetterBody() {
+  navigator.clipboard.writeText(document.getElementById('p-body').textContent).then(showToast);
+}
+
+renderAll();
+</script>
+</body>
+</html>

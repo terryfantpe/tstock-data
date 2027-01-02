@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01｜消保會線上申訴範本與 600/400 字即時檢查器</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #172033;
+    --border: #2e3f5c;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --danger: #f87171;
+    --success: #34d399;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 60px;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  .topnav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(11, 17, 32, 0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border); padding: 10px 18px;
+  }
+  .topnav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .nav-link {
+    text-decoration: none; color: var(--muted); font-size: 0.88rem; font-weight: 600;
+    padding: 7px 13px; border-radius: 8px; border: 1px solid transparent; transition: all 0.15s;
+  }
+  .nav-link:hover { color: #fff; border-color: var(--border); background: var(--card); }
+  .nav-link.active { color: #0b1120; background: var(--gold); border-color: var(--gold); }
+  .container { max-width: 1180px; margin: 24px auto 0; padding: 0 18px; }
+  .section {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px; margin-bottom: 22px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.55rem; color: #fff; }
+  h2 {
+    margin: 0 0 16px; font-size: 1.2rem; color: var(--accent);
+    border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  .form-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;
+    margin-bottom: 14px;
+  }
+  .field label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+  .field input {
+    width: 100%; padding: 8px 11px; border-radius: 8px;
+    border: 1px solid var(--border); background: #0b1120; color: #fff; font-size: 0.9rem;
+  }
+  .field input:focus { outline: none; border-color: var(--accent); }
+  .tab-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .btn {
+    cursor: pointer; border: 1px solid var(--border); background: #0f172a; color: var(--text);
+    padding: 9px 15px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.active { background: var(--gold); color: #0b1120; border-color: var(--gold); }
+  .btn-primary {
+    background: var(--accent); color: #0b1120; border-color: var(--accent); font-weight: 700;
+  }
+  .btn-primary:hover { background: #7dd3fc; color: #0b1120; }
+  .btn-copy {
+    background: rgba(52,211,153,0.16); color: var(--success); border: 1px solid rgba(52,211,153,0.45);
+  }
+  .btn-copy:hover { background: rgba(52,211,153,0.3); color: #fff; }
+  .editor-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px; flex-wrap: wrap; gap: 8px;
+  }
+  .char-count { font-size: 0.9rem; font-weight: 700; color: var(--success); }
+  .char-count.over { color: var(--danger); }
+  textarea {
+    width: 100%; background: #0b1120; color: #f8fafc; border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; font-family: inherit; font-size: 0.95rem; line-height: 1.68;
+    resize: vertical;
+  }
+  textarea:focus { outline: none; border-color: var(--gold); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #0f172a; color: var(--accent); }
+  .ext-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; background: rgba(56,189,248,0.15); color: var(--accent);
+    border: 1px solid rgba(56,189,248,0.4); padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 0.9rem;
+  }
+  .ext-btn:hover { background: var(--accent); color: #0b1120; }
+  .toast {
+    position: fixed; bottom: 24px; right: 24px;
+    background: #065f46; color: #ecfdf5; border: 1px solid #34d399;
+    padding: 10px 18px; border-radius: 10px; font-weight: 600;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s; box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="nav-link" href="index.html">🏠 00 總索引戰情中心</a>
+    <a class="nav-link active" href="01-appeal.html">📝 01 消保會線上申訴範本 (600/400字)</a>
+    <a class="nav-link" href="02-notice.html">📨 02 LINE與存證信函催告產生器</a>
+    <a class="nav-link" href="03-evidence-pdf.html">📎 03 上傳專用PDF附件＆照片排版器</a>
+    <a class="nav-link" href="04-playbook.html">⚖️ 04 協商攻防注意事項＆驗收把關表</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="section" style="border-left:5px solid var(--gold);">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+      <div>
+        <h1>📝 行政院消保會線上申訴範本 ＆ 600 / 400 字即時檢查器</h1>
+        <p style="margin:0;color:var(--muted);font-size:0.93rem;">
+          完全對齊「行政院消費者保護會線上申訴系統」欄位上限（申訴事由 ≤ 600 字、請求內容 ≤ 400 字），支援一鍵套用基本資料與複製貼上。
+        </p>
+      </div>
+      <a class="ext-btn" href="https://appeal.cpc.ey.gov.tw/" target="_blank" rel="noopener">🌐 開啟消保會線上申訴官網 ↗</a>
+    </div>
+  </div>
+
+  <!-- 快速自動帶入列 -->
+  <div class="section">
+    <h2>⚡ 一、選填基本資料（填完點「一鍵帶入範本」，自動替換所有括號並算字數）</h2>
+    <div class="form-grid">
+      <div class="field"><label>設計公司／商號全名</label><input id="f-comp" placeholder="例：○○室內裝修設計有限公司"></div>
+      <div class="field"><label>負責人／設計師姓名</label><input id="f-boss" placeholder="例：王○○"></div>
+      <div class="field"><label>裝潢房屋地址</label><input id="f-addr" placeholder="例：○○市○○區○○路○號○樓"></div>
+      <div class="field"><label>簽約日期（民國）</label><input id="f-sdate" placeholder="例：115年8月15日"></div>
+      <div class="field"><label>原定完工日（民國）</label><input id="f-edate" placeholder="例：115年12月15日"></div>
+      <div class="field"><label>工程總價（元）</label><input id="f-total" placeholder="例：1,200,000"></div>
+      <div class="field"><label>累計已付金額（元）</label><input id="f-paid" placeholder="例：960,000"></div>
+      <div class="field"><label>漏水起泡位置描述</label><input id="f-loc" placeholder="例：客廳主牆、走廊及主臥天花板"></div>
+      <div class="field"><label>開始反應日期（民國）</label><input id="f-rdate" placeholder="例：115年12月10日"></div>
+      <div class="field"><label>正式限期催告日（民國）</label><input id="f-ndate" placeholder="例：116年1月2日"></div>
+      <div class="field"><label>預估退賠／修復求償額（元）</label><input id="f-claim" placeholder="例：280,000"></div>
+    </div>
+    <button class="btn btn-primary" onclick="applyVariables()">⚡ 一鍵將上方資料帶入目前範本</button>
+  </div>
+
+  <!-- 範本切換與即時字數檢查編輯器 -->
+  <div class="section">
+    <h2>📋 二、選擇簽約情境 ＆ 即時字數檢查編輯區</h2>
+    <div class="tab-bar">
+      <button class="btn active" id="tab-s1" onclick="selectTab('S1')">★ 本案專屬 A（統包簽給設計師）：未驗收漏水起泡＋設計師與工班互推</button>
+      <button class="btn" id="tab-s2" onclick="selectTab('S2')">★ 本案專屬 B（設計與工程拆約簽）：同告設計師監造失職＋工頭漏水</button>
+      <button class="btn" id="tab-b" onclick="selectTab('B')">通用 C：收款後工程嚴重延宕無故停工</button>
+      <button class="btn" id="tab-c" onclick="selectTab('C')">通用 D：施工品質不良＋擅自追加工程款</button>
+    </div>
+
+    <div style="margin-bottom:20px;">
+      <div class="editor-header">
+        <strong>欄位 1：【申訴事由（爭議經過）】（消保會系統上限：600 字）</strong>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="cnt-fact" class="char-count">0 / 600 字</span>
+          <button class="btn btn-copy" onclick="copyBox('txt-fact')">📋 複製「申訴事由」</button>
+        </div>
+      </div>
+      <textarea id="txt-fact" rows="10" oninput="refreshCounts()"></textarea>
+    </div>
+
+    <div>
+      <div class="editor-header">
+        <strong>欄位 2：【請求內容（主要訴求）】（消保會系統上限：400 字）</strong>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="cnt-req" class="char-count">0 / 400 字</span>
+          <button class="btn btn-copy" onclick="copyBox('txt-req')">📋 複製「請求內容」</button>
+        </div>
+      </div>
+      <textarea id="txt-req" rows="7" oninput="refreshCounts()"></textarea>
+    </div>
+  </div>
+
+  <!-- 消保會線上系統其他欄位填寫小抄 -->
+  <div class="section">
+    <h2>🧭 三、消保會線上系統（appeal.cpc.ey.gov.tw）各欄位填寫防錯對照表</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%;">消保會系統欄位</th>
+          <th style="width:76%;">正確填寫方式與防退件重點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>企業經營者（被申訴人）</strong></td>
+          <td>
+            • 先至「經濟部商工登記公示資料查詢」輸入對方公司或工程行名稱，填入<strong>一字不差的法定登記名稱、負責人姓名、電話與公司登記地址</strong>（公文才寄得到）。<br>
+            • 若對方是未開公司的「個人設計師／個人工頭」：名稱填其<strong>真實姓名（註明承攬室內裝修業務）</strong>，地址填合約上的聯絡地址或戶籍地址。
+          </td>
+        </tr>
+        <tr>
+          <td><strong>消費發生地 ／ 管轄縣市</strong></td>
+          <td>建議優先選擇<strong>「裝潢房屋所在地」</strong>之縣市政府（方便屋主就近出席第二次消保官協商會，若有需要現場會勘也最方便）。</td>
+        </tr>
+        <tr>
+          <td><strong>爭議類型 ／ 商品服務名稱</strong></td>
+          <td>選擇「房屋／室內設計裝修（或房屋修繕工程）」，務必確認勾選為<strong>個人自住消費使用</strong>（切勿填寫公司行號統編作為買受人，否則會被判定非消費關係不受理）。</td>
+        </tr>
+        <tr>
+          <td><strong>佐證附件上傳區</strong></td>
+          <td>
+            • <strong>僅接受 PDF 檔案</strong>（最多 10 個 PDF、總容量 ≤ 40MB；傳 JPG 或 Word 會被系統直接擋下）。<br>
+            • 請直接使用本工具箱的 <strong><a href="03-evidence-pdf.html" style="color:var(--accent);">【03 上傳專用 PDF 附件產生器】</a></strong> 把漏水起泡照片與時間軸一鍵轉存成標準 PDF！
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div id="toast" class="toast">✅ 已複製到剪貼簿！可直接貼入消保會網頁</div>
+
+<script>
+let currentKey = 'S1';
+
+function buildTemplates(v) {
+  const comp = v.comp || '【○○室內裝修設計有限公司／工作室】';
+  const boss = v.boss || '【○○○】';
+  const addr = v.addr || '【○○市○○區○○路○號○樓】';
+  const sdate = v.sdate || '115年【○】月【○】日';
+  const edate = v.edate || '115年【○】月【○】日';
+  const total = v.total || '【○○○,○○○】';
+  const paid = v.paid || '【○○○,○○○】';
+  const loc = v.loc || '【牆面及天花板多處】';
+  const rdate = v.rdate || '【○】月【○】日';
+  const ndate = v.ndate || '116年1月【○】日';
+  const claim = v.claim || '【○○○,○○○】';
+
+  return {
+    S1: {
+      fact: `本人於民國${sdate}與相對人「${comp}」（負責人／設計師：${boss}）簽訂自住房屋室內裝潢承攬合約，施作地址為${addr}，約定總價新台幣（下同）${total}元，預定完工日為${edate}，本人已依約給付工程款共計${paid}元（詳附件二合約報價單及匯款證明），目前工程尚未完工驗收。
+惟在尚未驗收交屋前，現場${loc}即發生嚴重漏水瑕疵，導致大量吸水、油漆起水泡腫脹並大面積脫落（詳附件三現場照片）。本人自${rdate}起多次通知相對人查明漏水源頭並澈底修復，詎相對人竟與其下包施作工班互相推諉卸責、一再拖延拒不處理。按相對人為本件工程承攬人，依民法第224條應就其僱用工班之施工過失負完全責任，且依民法第508條規定，未驗收受領前之毀損危險概由承攬人負擔。本人已於${ndate}依民法第493條正式限期催告相對人進場修補（詳附件四），仍未獲妥善解決，爰依消保法第43條提出申訴（明細詳附件一）。`,
+      req: `一、請相對人不得再以工班推諉為由拖延，應於7日內查明並出示具體漏水原因與修復工法，並於14日內無償完成「漏水源頭根治修復（非僅表面重刷油漆）、通過試水測壓確認無滲漏及牆體乾燥後，重新批土上漆並更換受潮受損建材」，經本人會同驗收合格。於驗收合格前，本人依法行使同時履行抗辯權暫停給付尾款。
+二、倘相對人逾期仍未修妥或拒絕修補，本人爰依民法第493條第2項、第494條及第495條規定，不再由相對人施作，請求減少工程報酬並由相對人退還溢付款項、賠償另行委請第三方抓漏修復之必要費用及逾期違約金共計新台幣${claim}元。`
+    },
+    S2: {
+      fact: `本人於民國${sdate}就位於${addr}之自住房屋裝潢，分別委託相對人一「${comp}」（設計師：${boss}）負責室內設計與工程監造管理，並由其引介工班承攬工程施作，總費用共計新台幣（下同）${total}元，本人已給付${paid}元（詳附件二），目前工程尚未完工驗收。
+惟尚未驗收交屋前，現場${loc}即發生嚴重漏水，導致牆面大量吸水、油漆鼓起水泡並大面積脫落（詳附件三照片）。本人自${rdate}起多次要求查明漏水源頭修復，詎設計師與施作工班竟互相推諉卸責、一再拖延不理。按工程尚未驗收（民法第508條危險由承攬方負擔），施作方負有承攬瑕疵修補義務，設計師亦負有監造把關與督導改善之契約責任，雙方不得互推損害消費者權益。本人已於${ndate}依民法第493條限期催告改善（詳附件四）未果，爰依消保法第43條提出申訴，請通知雙方到場釐清並負起修復與賠償責任。`,
+      req: `一、請相對人雙方停止互相推諉，於7日內會同查明漏水源頭並提出修復計畫，於14日內無償完成「漏水源頭根治、試水測壓無滲漏、牆體乾燥後重新批土上漆及更換受潮受損建材」（絕不接受僅刮表面重刷油漆），於驗收合格前本人依法暫停給付尾款。
+二、倘逾期仍未根治修妥，本人依民法第493條第2項、第494條、第495條及委任監造債務不履行規定，請求減少價金、退還溢付款並連帶賠償另請第三方抓漏修復之必要費用共新台幣${claim}元。`
+    },
+    B: {
+      fact: `本人於民國${sdate}與相對人「${comp}」（負責人：${boss}）簽訂自住房屋修繕裝潢承攬合約，地址為${addr}，約定總價新台幣（下同）${total}元，預定完工日為${edate}，本人已依約給付工程款共計${paid}元（詳附件二）。
+詎相對人收款後工程嚴重延宕，目前尚未完工驗收，現場不僅有多項工項未施作且存有${loc}漏水起泡瑕疵（詳附件三現況照片），更自${rdate}起無故停工拖延。本人於${ndate}正式依民法第493條催告相對人限期於7日內進場復工並修補瑕疵（詳附件四），相對人仍置之不理。因已付工程款遠超現場實際合格施作價值，爰依消費者保護法第43條提出申訴（結算明細詳附件一）。`,
+      req: `一、因相對人嚴重逾期停工且經定期催告仍未改善，請相對人同意終止（解除）本件裝潢承攬契約，並會同結算現場已完成且合格之工項價值。
+二、請相對人依民法第494條、第495條及第502條規定，退還未施作工項之溢付工程款並賠償另行委請第三人抓漏修復瑕疵費用及逾期違約金，合計應返還並賠償本人新台幣${claim}元。`
+    },
+    C: {
+      fact: `本人於民國${sdate}委託相對人「${comp}」（負責人：${boss}）施作位於${addr}之自住房屋裝潢修繕工程，原約定總價新台幣（下同）${total}元，本人已給付${paid}元（詳附件二），工程尚未驗收。
+惟查相對人施工發生重大違約：第一，現場${loc}發生嚴重漏水致油漆吸水起泡脫落，且多處品質規格與報價單不符（詳附件三照片），設計師竟與工班互推不修；第二，相對人在未經本人事前書面確認同意下，單方要求追加非約定款項並拖延停工。本人已於${ndate}依民法第493條限期催告相對人依約無償修補（詳附件四），仍未獲改善，爰依消保法第43條提出申訴。`,
+      req: `一、相對人未經本人事前同意擅自追加之款項違反約定，應予全數撤銷不得請求。
+二、請相對人於14日內依原約定規格無償根治漏水源頭、待牆體乾燥重刷油漆並修補所有瑕疵（驗收合格前依法暫停付尾款）；倘逾期未修妥，本人依民法第494條及第495條請求減少報酬並賠償另請第三人修復之必要費用新台幣${claim}元。`
+    }
+  };
+}
+
+function getFormVars() {
+  return {
+    comp: document.getElementById('f-comp').value.trim(),
+    boss: document.getElementById('f-boss').value.trim(),
+    addr: document.getElementById('f-addr').value.trim(),
+    sdate: document.getElementById('f-sdate').value.trim(),
+    edate: document.getElementById('f-edate').value.trim(),
+    total: document.getElementById('f-total').value.trim(),
+    paid: document.getElementById('f-paid').value.trim(),
+    loc: document.getElementById('f-loc').value.trim(),
+    rdate: document.getElementById('f-rdate').value.trim(),
+    ndate: document.getElementById('f-ndate').value.trim(),
+    claim: document.getElementById('f-claim').value.trim()
+  };
+}
+
+function selectTab(key) {
+  currentKey = key;
+  document.querySelectorAll('.tab-bar .btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + key.toLowerCase()).classList.add('active');
+  applyVariables();
+}
+
+function applyVariables() {
+  const t = buildTemplates(getFormVars())[currentKey];
+  document.getElementById('txt-fact').value = t.fact;
+  document.getElementById('txt-req').value = t.req;
+  refreshCounts();
+}
+
+function refreshCounts() {
+  const fLen = document.getElementById('txt-fact').value.length;
+  const rLen = document.getElementById('txt-req').value.length;
+  const fEl = document.getElementById('cnt-fact');
+  const rEl = document.getElementById('cnt-req');
+
+  fEl.textContent = fLen + ' / 600 字' + (fLen > 600 ? '（⚠️ 超過上限，請精簡！）' : '（✅ 符合系統上限）');
+  fEl.className = 'char-count' + (fLen > 600 ? ' over' : '');
+
+  rEl.textContent = rLen + ' / 400 字' + (rLen > 400 ? '（⚠️ 超過上限，請精簡！）' : '（✅ 符合系統上限）');
+  rEl.className = 'char-count' + (rLen > 400 ? ' over' : '');
+}
+
+function copyBox(id) {
+  navigator.clipboard.writeText(document.getElementById(id).value).then(() => {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  });
+}
+
+selectTab('S1');
+</script>
+</body>
+</html>

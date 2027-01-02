@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>00MAIN｜房屋裝潢未驗收漏水起泡 ＆ 消保官申訴作戰總索引</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #172033;
+    --card-hover: #1e293b;
+    --border: #2e3f5c;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --danger: #f87171;
+    --success: #34d399;
+    --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 0 60px;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .topnav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(11, 17, 32, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 18px;
+  }
+  .topnav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .nav-link {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: all 0.15s ease;
+  }
+  .nav-link:hover { color: #fff; border-color: var(--border); background: var(--card); }
+  .nav-link.active {
+    color: #0b1120;
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+  .container { max-width: 1180px; margin: 24px auto 0; padding: 0 18px; }
+  .hero {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--gold);
+    border-radius: 16px;
+    padding: 26px 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+  }
+  .hero h1 { margin: 0 0 8px; font-size: 1.7rem; color: #fff; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .kpi-label { font-size: 0.82rem; color: var(--muted); font-weight: 700; letter-spacing: 0.5px; }
+  .kpi-val { font-size: 1.12rem; font-weight: 700; margin: 6px 0; }
+  .kpi-desc { font-size: 0.85rem; color: #cbd5e1; }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  h2 {
+    margin: 0 0 16px; font-size: 1.25rem; color: var(--accent);
+    border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  .module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 16px;
+  }
+  .mod-card {
+    display: flex; flex-direction: column; justify-content: space-between;
+    background: #0f172a;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .mod-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    background: var(--card-hover);
+  }
+  .mod-tag {
+    display: inline-block; font-size: 0.78rem; font-weight: 700;
+    padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
+    background: rgba(56,189,248,0.14); color: var(--accent); border: 1px solid rgba(56,189,248,0.3);
+  }
+  .mod-tag.gold { background: rgba(251,191,36,0.14); color: var(--gold); border-color: rgba(251,191,36,0.35); }
+  .mod-tag.green { background: rgba(52,211,153,0.14); color: var(--success); border-color: rgba(52,211,153,0.35); }
+  .mod-tag.purple { background: rgba(192,132,252,0.14); color: var(--purple); border-color: rgba(192,132,252,0.35); }
+  .mod-title { font-size: 1.12rem; font-weight: 700; color: #fff; margin: 0 0 8px; }
+  .mod-desc { font-size: 0.89rem; color: var(--muted); margin: 0 0 16px; }
+  .mod-cta {
+    display: inline-block; font-size: 0.88rem; font-weight: 700; color: var(--accent);
+  }
+  .check-list { list-style: none; padding: 0; margin: 0; }
+  .check-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 12px 14px; border-radius: 10px;
+    background: #0f172a; border: 1px solid var(--border);
+    margin-bottom: 10px; cursor: pointer;
+  }
+  .check-list li.done { opacity: 0.65; border-color: rgba(52,211,153,0.4); }
+  .check-list input[type="checkbox"] {
+    width: 19px; height: 19px; margin-top: 3px; accent-color: var(--success); cursor: pointer;
+  }
+  .svg-wrap { width: 100%; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="nav-link active" href="index.html">🏠 00 總索引戰情中心</a>
+    <a class="nav-link" href="01-appeal.html">📝 01 消保會線上申訴範本 (600/400字)</a>
+    <a class="nav-link" href="02-notice.html">📨 02 LINE與存證信函催告產生器</a>
+    <a class="nav-link" href="03-evidence-pdf.html">📎 03 上傳專用PDF附件＆照片排版器</a>
+    <a class="nav-link" href="04-playbook.html">⚖️ 04 協商攻防注意事項＆驗收把關表</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <h1>🏠 房屋裝潢未驗收漏水起泡 ＆ 設計師工班互推 — 消保官申訴全套工具箱</h1>
+    <p>本系統專為「裝潢未驗收即嚴重漏水、油漆吸水起泡脫落、設計師與工班互推拖延」量身打造，所有申訴文、催告函、PDF 證據附件與協商教戰守則均已完整互動 HTML 化。</p>
+  </div>
+
+  <!-- 頂部四大戰情指標 -->
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">🛡️ 最大法律優勢（尚未驗收）</div>
+      <div class="kpi-val" style="color:var(--success);">民法 §508 ＋ §264 扣留尾款</div>
+      <div class="kpi-desc">未驗收前一切漏水毀損風險 100% 由承攬人負擔；驗收合格前<strong>合法拒付尾款</strong>、絕不簽驗收單。</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">⚖️ 破解「設計師與工班互推」</div>
+      <div class="kpi-val" style="color:var(--gold);">民法 §224 履行輔助人責任</div>
+      <div class="kpi-desc">工班是設計師找的下包，工班做壞＝設計師做壞！申訴直接告簽約的設計公司，封殺推託藉口。</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">🚨 嚴防假修騙驗收</div>
+      <div class="kpi-val" style="color:var(--danger);">禁只刮除水泡重刷油漆</div>
+      <div class="kpi-desc">油漆吸水起泡必有底層漏水源！須「抓出水源斷水 → 打壓試水 → 牆體乾燥 → 重批土刷漆＋換受潮板材」。</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">📎 消保會線上系統硬規格</div>
+      <div class="kpi-val" style="color:var(--accent);">600 / 400 字 ＆ 僅收 PDF</div>
+      <div class="kpi-desc">appeal.cpc.ey.gov.tw 事由限 600 字、訴求限 400 字；附件不收 JPG/Word，請用 03 工具直接轉存 PDF。</div>
+    </div>
+  </div>
+
+  <!-- 維權五步標準作戰流程圖 SVG -->
+  <div class="section">
+    <h2>🗺️ 一、標準維權作戰五步流程圖（千萬別跳過 Step 2 就自己找人敲牆！）</h2>
+    <div class="svg-wrap">
+      <svg viewBox="0 0 1060 155" width="100%" style="min-width:780px;display:block;">
+        <!-- Step 1 -->
+        <rect x="10" y="18" width="190" height="118" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="105" y="44" fill="#38bdf8" font-size="13" font-weight="bold" text-anchor="middle">STEP 1｜現場證據保全</text>
+        <text x="105" y="68" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 錄影水泡鼓起按壓出水</text>
+        <text x="105" y="90" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 拍周邊受潮木作與地板</text>
+        <text x="105" y="112" fill="#94a3b8" font-size="11.5" text-anchor="middle">• 截圖設計師工班互推對話</text>
+        <polygon points="206,77 220,70 220,84" fill="#64748b"/>
+        <line x1="200" y1="77" x2="218" y2="77" stroke="#64748b" stroke-width="2"/>
+
+        <!-- Step 2 -->
+        <rect x="224" y="18" width="195" height="118" rx="12" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+        <text x="321" y="44" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">STEP 2｜發限期催告 (必做)</text>
+        <text x="321" y="68" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 依民法 §493 定7~14日修妥</text>
+        <text x="321" y="90" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 傳 LINE 催告文並截圖已讀</text>
+        <text x="321" y="112" fill="#fbbf24" font-size="11.5" text-anchor="middle">• 同步寄郵局雙掛號存證信函</text>
+        <polygon points="425,77 439,70 439,84" fill="#64748b"/>
+        <line x1="419" y1="77" x2="437" y2="77" stroke="#64748b" stroke-width="2"/>
+
+        <!-- Step 3 -->
+        <rect x="443" y="18" width="195" height="118" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+        <text x="540" y="44" fill="#34d399" font-size="13" font-weight="bold" text-anchor="middle">STEP 3｜第一次線上申訴</text>
+        <text x="540" y="68" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 用 01 範本貼入消保會系統</text>
+        <text x="540" y="90" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 用 03 產生 PDF 證據上傳</text>
+        <text x="540" y="112" fill="#94a3b8" font-size="11.5" text-anchor="middle">• 市政府發函限業者 15 日處理</text>
+        <polygon points="644,77 658,70 658,84" fill="#64748b"/>
+        <line x1="638" y1="77" x2="656" y2="77" stroke="#64748b" stroke-width="2"/>
+
+        <!-- Step 4 -->
+        <rect x="662" y="18" width="190" height="118" rx="12" fill="#0f172a" stroke="#c084fc" stroke-width="2"/>
+        <text x="757" y="44" fill="#c084fc" font-size="13" font-weight="bold" text-anchor="middle">STEP 4｜消保官面對面協商</text>
+        <text x="757" y="68" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 15日未果立刻按第二次申訴</text>
+        <text x="757" y="90" fill="#f1f5f9" font-size="12.5" text-anchor="middle">• 帶外部紅外線抓漏估價單</text>
+        <text x="757" y="112" fill="#c084fc" font-size="11.5" text-anchor="middle">• 查核對方有無合法室裝業牌照</text>
+        <polygon points="858,77 872,70 872,84" fill="#64748b"/>
+        <line x1="852" y1="77" x2="870" y2="77" stroke="#64748b" stroke-width="2"/>
+
+        <!-- Step 5 -->
+        <rect x="876" y="18" width="174" height="118" rx="12" fill="#0f172a" stroke="#f87171" stroke-width="2"/>
+        <text x="963" y="44" fill="#f87171" font-size="13" font-weight="bold" text-anchor="middle">STEP 5｜雙軌收尾結案</text>
+        <text x="963" y="68" fill="#f1f5f9" font-size="12.5" text-anchor="middle">A. 限期根治＋試水保固驗收</text>
+        <text x="963" y="90" fill="#f1f5f9" font-size="12.5" text-anchor="middle">B. 終止合約減價退溢付款</text>
+        <text x="963" y="112" fill="#94a3b8" font-size="11.5" text-anchor="middle">（調解書核定等同法院判決）</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 四大 HTML 專頁工具導覽卡片 -->
+  <div class="section">
+    <h2>🧰 二、全套 HTML 互動範本與產生器總覽（點擊卡片直接進入）</h2>
+    <div class="module-grid">
+      <a class="mod-card" href="01-appeal.html">
+        <div>
+          <span class="mod-tag gold">核心必用 01</span>
+          <div class="mod-title">📝 消保會線上申訴範本與即時字數檢查器</div>
+          <p class="mod-desc">內建「自動帶入資料欄位」與「600字 / 400字即時檢查燈號」，預設載入本案未驗收漏水起泡＋設計師工班互推專屬版（含統包簽約版與拆約雙告版）。</p>
+        </div>
+        <span class="mod-cta">開啟線上申訴範本器 →</span>
+      </a>
+
+      <a class="mod-card" href="02-notice.html">
+        <div>
+          <span class="mod-tag">前置必發 02</span>
+          <div class="mod-title">📨 LINE 正式催告文 ＆ 郵局存證信函產生器</div>
+          <p class="mod-desc">落實《民法》第 493 條先行限期催告鐵律！輸入一次基本資料，同步產出「LINE 群組催告全文」與「可直接 A4 列印寄出的郵局存證信函」。</p>
+        </div>
+        <span class="mod-cta">開啟催告函產生器 →</span>
+      </a>
+
+      <a class="mod-card" href="03-evidence-pdf.html">
+        <div>
+          <span class="mod-tag green">證據轉 PDF 03</span>
+          <div class="mod-title">📎 消保會上傳專用 PDF 附件＆照片排版器</div>
+          <p class="mod-desc">解決消保會「不收 JPG 照片與 Word、只收 PDF」的限制！可直接選取手機／電腦裡的漏水水泡照片排版、自動試算四欄求償金額，一鍵另存標準 PDF。</p>
+        </div>
+        <span class="mod-cta">開啟 PDF 附件產生器 →</span>
+      </a>
+
+      <a class="mod-card" href="04-playbook.html">
+        <div>
+          <span class="mod-tag purple">實戰攻防 04</span>
+          <div class="mod-title">⚖️ 協商攻防注意事項、反擊話術＆驗收把關表</div>
+          <p class="mod-desc">收錄消保官協調會「廠商 5 大推託話術 vs 屋主標準反擊金句」、室內裝修業牌照查核技巧，以及防止假修的「復工試水乾燥驗收 10 項檢核表」。</p>
+        </div>
+        <span class="mod-cta">開啟攻防教戰與驗收表 →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 今日立即行動勾選清單 -->
+  <div class="section">
+    <h2>✅ 三、今日立即行動檢核清單（勾選進度會自動儲存於瀏覽器）</h2>
+    <ul class="check-list" id="todo-list">
+      <li onclick="toggleCheck(0)"><input type="checkbox" id="chk-0" onclick="event.stopPropagation();toggleCheck(0)"><div><strong>1. 現場動態錄影與拍照保全（勿先刮破水泡）：</strong>拍下油漆水泡鼓起、按壓滲水／滴水、以及周邊木作櫃體／木地板／插座受潮狀況，並將設計師與工班互推的 LINE 對話完整截圖。</div></li>
+      <li onclick="toggleCheck(1)"><input type="checkbox" id="chk-1" onclick="event.stopPropagation();toggleCheck(1)"><div><strong>2. 扣住所有未付尾款、拒簽驗收單：</strong>確認目前尚有多少尾款未付，絕不因對方口頭承諾「先付尾款再幫你補漆保固」而匯款。</div></li>
+      <li onclick="toggleCheck(2)"><input type="checkbox" id="chk-2" onclick="event.stopPropagation();toggleCheck(2)"><div><strong>3. 發出【02 工具】的 LINE 正式限期催告文＋郵局存證信函：</strong>正式押出 7 日查明水源、14 日根治修復期限，完成《民法》第 493 條法定催告程序。</div></li>
+      <li onclick="toggleCheck(3)"><input type="checkbox" id="chk-3" onclick="event.stopPropagation();toggleCheck(3)"><div><strong>4. 查明設計公司登記資料＆室裝牌照：</strong>至「經濟部商工登記」查明完整公司名稱與地址，並至「內政部國土管理署」查核對方是否有合法室內裝修業登記證。</div></li>
+      <li onclick="toggleCheck(4)"><input type="checkbox" id="chk-4" onclick="event.stopPropagation();toggleCheck(4)"><div><strong>5. 用【03 工具】匯出 PDF 證據、搭配【01 工具】送出消保會線上申訴：</strong>前往 <code>appeal.cpc.ey.gov.tw</code> 完成第一次線上申訴，並記下 15 天期滿日準備推進第二次消保官協商。</div></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEY = 'sister_house_main_todo_v1';
+function loadTodo() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    for (let i = 0; i < 5; i++) {
+      const cb = document.getElementById('chk-' + i);
+      if (cb) {
+        cb.checked = !!saved[i];
+        cb.parentElement.classList.toggle('done', !!saved[i]);
+      }
+    }
+  } catch (e) {}
+}
+function toggleCheck(idx) {
+  const cb = document.getElementById('chk-' + idx);
+  if (event.target !== cb) cb.checked = !cb.checked;
+  cb.parentElement.classList.toggle('done', cb.checked);
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    saved[idx] = cb.checked;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+  } catch (e) {}
+}
+loadTodo();
+</script>
+</body>
+</html>

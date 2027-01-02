@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03｜消保會上傳專用 PDF 附件＆漏水起泡照片排版產生器</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #172033;
+    --border: #2e3f5c;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --danger: #f87171;
+    --success: #34d399;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 60px;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+  }
+  .topnav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(11, 17, 32, 0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border); padding: 10px 18px;
+  }
+  .topnav-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .nav-link {
+    text-decoration: none; color: var(--muted); font-size: 0.88rem; font-weight: 600;
+    padding: 7px 13px; border-radius: 8px; border: 1px solid transparent; transition: all 0.15s;
+  }
+  .nav-link:hover { color: #fff; border-color: var(--border); background: var(--card); }
+  .nav-link.active { color: #0b1120; background: var(--gold); border-color: var(--gold); }
+  .container { max-width: 1180px; margin: 24px auto 0; padding: 0 18px; }
+  .section {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px; margin-bottom: 22px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.52rem; color: #fff; }
+  h2 {
+    margin: 0 0 14px; font-size: 1.18rem; color: var(--accent);
+    border-bottom: 1px solid var(--border); padding-bottom: 8px;
+  }
+  .btn {
+    cursor: pointer; border: 1px solid var(--border); background: #0f172a; color: var(--text);
+    padding: 9px 16px; border-radius: 8px; font-size: 0.9rem; font-weight: 600; transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-print {
+    background: var(--gold); color: #0b1120; border-color: var(--gold); font-weight: 700; font-size: 0.98rem;
+  }
+  .btn-print:hover { background: #fde68a; }
+  .btn-add {
+    background: rgba(56,189,248,0.16); color: var(--accent); border-color: rgba(56,189,248,0.4);
+  }
+  .btn-del {
+    background: rgba(248,113,113,0.15); color: var(--danger); border-color: rgba(248,113,113,0.4);
+    padding: 4px 10px; font-size: 0.8rem;
+  }
+  input.tbl-in, textarea.tbl-in {
+    width: 100%; background: #0b1120; color: #fff; border: 1px solid var(--border);
+    border-radius: 6px; padding: 7px 10px; font-family: inherit; font-size: 0.9rem;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-bottom: 12px; }
+  th, td { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: middle; }
+  th { background: #0f172a; color: var(--accent); }
+  .calc-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-bottom: 14px;
+  }
+  .calc-card {
+    background: #0f172a; border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+  }
+  .calc-card label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 6px; font-weight: 700; }
+  .calc-res {
+    background: rgba(52,211,153,0.1); border: 1px solid rgba(52,211,153,0.45);
+    border-radius: 10px; padding: 16px; font-size: 1rem;
+  }
+  .photo-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 14px;
+  }
+  .photo-card {
+    background: #0f172a; border: 1px solid var(--border); border-radius: 10px; padding: 12px;
+    page-break-inside: avoid;
+  }
+  .photo-card img {
+    width: 100%; max-height: 280px; object-fit: contain; background: #000;
+    border-radius: 6px; margin-bottom: 8px; display: block;
+  }
+  .print-only-header { display: none; }
+  @media print {
+    body { background: #fff !important; color: #000 !important; padding: 0; }
+    .topnav, .no-print { display: none !important; }
+    .container { max-width: 100%; margin: 0; padding: 0; }
+    .print-only-header {
+      display: block; text-align: center; border-bottom: 2px solid #000;
+      padding-bottom: 10px; margin-bottom: 16px;
+    }
+    .section {
+      background: #fff !important; border: 1px solid #999 !important;
+      border-radius: 6px; padding: 14px; margin-bottom: 16px; page-break-inside: avoid;
+    }
+    h1, h2, th, td, label, div, span { color: #000 !important; }
+    th { background: #f1f5f9 !important; }
+    th, td { border: 1px solid #555 !important; }
+    input.tbl-in, textarea.tbl-in {
+      background: transparent !important; color: #000 !important;
+      border: none !important; padding: 2px 0; font-weight: 600;
+    }
+    .calc-card, .calc-res, .photo-card {
+      background: #fff !important; border: 1px solid #888 !important;
+    }
+    .photo-card img { background: #f8fafc !important; max-height: 240px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="nav-link" href="index.html">🏠 00 總索引戰情中心</a>
+    <a class="nav-link" href="01-appeal.html">📝 01 消保會線上申訴範本 (600/400字)</a>
+    <a class="nav-link" href="02-notice.html">📨 02 LINE與存證信函催告產生器</a>
+    <a class="nav-link active" href="03-evidence-pdf.html">📎 03 上傳專用PDF附件＆照片排版器</a>
+    <a class="nav-link" href="04-playbook.html">⚖️ 04 協商攻防注意事項＆驗收把關表</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="print-only-header">
+    <h1 style="margin:0;font-size:1.4rem;">室內裝潢消費爭議申訴 — 爭議明細、金額結算與現場漏水起泡證據附件</h1>
+    <div style="font-size:0.9rem;margin-top:4px;">（供行政院消費者保護會線上申訴及消保官協商會議審查使用）</div>
+  </div>
+
+  <div class="section no-print" style="border-left:5px solid var(--success);">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <h1>📎 消保會上傳專用 PDF 附件 ＆ 漏水油漆起泡照片排版產生器</h1>
+        <p style="margin:0;color:var(--muted);font-size:0.92rem;">
+          消保會系統<strong>不收 JPG/PNG 照片與 Word 檔，只接受 PDF 檔</strong>！在本頁填好時間軸、金額試算並選取現場漏水水泡照片後，點擊右側按鈕選<strong>「目的地：另存為 PDF」</strong>即可直接產生標準白底黑字 PDF 上傳！
+        </p>
+      </div>
+      <button class="btn btn-print" onclick="window.print()">🖨️ 一鍵列印 ／ 另存為標準 PDF</button>
+    </div>
+  </div>
+
+  <!-- 表一：案件基本資訊與爭議時間軸 -->
+  <div class="section">
+    <h2>📅 表一、案件基本資料與「未驗收漏水起泡／設計師工班互推」爭議時間軸</h2>
+    <div class="calc-grid">
+      <div class="calc-card"><label>申訴人（屋主）姓名</label><input class="tbl-in" placeholder="請輸入屋主姓名"></div>
+      <div class="calc-card"><label>被申訴人（設計公司／負責人）</label><input class="tbl-in" placeholder="請輸入設計公司與設計師姓名"></div>
+      <div class="calc-card"><label>裝潢施工房屋地址</label><input class="tbl-in" placeholder="請輸入裝潢房屋地址"></div>
+    </div>
+
+    <table id="timeline-tbl">
+      <thead>
+        <tr>
+          <th style="width:20%;">發生日期</th>
+          <th style="width:24%;">事件階段</th>
+          <th style="width:48%;">具體事實與設計師／工班互推經過</th>
+          <th class="no-print" style="width:8%;">操作</th>
+        </tr>
+      </thead>
+      <tbody id="timeline-body">
+        <tr>
+          <td><input class="tbl-in" value="115年○月○日"></td>
+          <td><input class="tbl-in" value="簽訂裝潢合約"></td>
+          <td><input class="tbl-in" value="簽訂自住房屋裝潢合約，約定工程總價○○萬元，原定○月○日完工。"></td>
+          <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>
+        </tr>
+        <tr>
+          <td><input class="tbl-in" value="115年○月～○月"></td>
+          <td><input class="tbl-in" value="依約給付各期工程款"></td>
+          <td><input class="tbl-in" value="屋主依約匯款共計○○萬元（目前工程尚未驗收交屋，尾款依法暫停給付）。"></td>
+          <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>
+        </tr>
+        <tr>
+          <td><input class="tbl-in" value="115年○月○日"></td>
+          <td><input class="tbl-in" value="未驗收即嚴重漏水起泡"></td>
+          <td><input class="tbl-in" value="現場牆面／天花板嚴重滲漏水，導致油漆大量吸水鼓起水泡並剝落脫皮。"></td>
+          <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>
+        </tr>
+        <tr>
+          <td><input class="tbl-in" value="115年○月～116年1月"></td>
+          <td><input class="tbl-in" value="設計師與工班互推拖延"></td>
+          <td><input class="tbl-in" value="多次通知修復，設計師竟與水電／防水／油漆工班互相推諉卸責，遲未抓出水源根治。"></td>
+          <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>
+        </tr>
+        <tr>
+          <td><input class="tbl-in" value="116年1月○日"></td>
+          <td><input class="tbl-in" value="依民法§493正式限期催告"></td>
+          <td><input class="tbl-in" value="發送正式限期催告通知（及存證信函），限7日內查明水源、14日內根治修妥。"></td>
+          <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="btn btn-add no-print" onclick="addRow()">➕ 新增一筆時間軸紀錄</button>
+  </div>
+
+  <!-- 表二：四欄財務結算自動試算器 -->
+  <div class="section">
+    <h2>💰 表二、工程款項現況與瑕疵修復求償試算表（自動計算至最多 2 位小數／整數）</h2>
+    <div class="calc-grid">
+      <div class="calc-card">
+        <label>合約約定總工程款（元）</label>
+        <input type="number" class="tbl-in" id="m-total" value="1000000" oninput="calcMoney()">
+      </div>
+      <div class="calc-card">
+        <label>(A) 屋主累計已付金額（元）</label>
+        <input type="number" class="tbl-in" id="m-paid" value="850000" oninput="calcMoney()">
+      </div>
+      <div class="calc-card">
+        <label>(B) 現場實際合格完成工項價值（元）</label>
+        <input type="number" class="tbl-in" id="m-done" value="700000" oninput="calcMoney()">
+      </div>
+      <div class="calc-card">
+        <label>(C) 第三方抓漏修復估價＋逾期違約金（元）</label>
+        <input type="number" class="tbl-in" id="m-fix" value="180000" oninput="calcMoney()">
+      </div>
+    </div>
+    <div class="calc-res" id="money-summary"></div>
+  </div>
+
+  <!-- 表三：漏水與油漆吸水起泡照片選取排版器 -->
+  <div class="section">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <h2 style="margin:0;border:none;padding:0;">📸 表三、未驗收嚴重漏水 ＆ 油漆吸水起水泡脫落現場證據對照表</h2>
+      <div class="no-print">
+        <label class="btn btn-add" style="display:inline-block;">
+          📂 選取電腦／手機裡的漏水與對話截圖照片（可多選）
+          <input type="file" id="photo-input" accept="image/*" multiple style="display:none;" onchange="handlePhotos(this.files)">
+        </label>
+      </div>
+    </div>
+    <p class="no-print" style="font-size:0.86rem;color:var(--muted);margin:8px 0 0;">
+      🔒 所有照片僅在您的瀏覽器本機記憶體內排版預覽，100% 不會上傳至任何外部伺服器。選完照片後在下方填寫位置與瑕疵說明，按右上角「另存為標準 PDF」即可直接上傳消保會！
+    </p>
+    <div id="photo-container" class="photo-grid"></div>
+  </div>
+</div>
+
+<script>
+function addRow() {
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><input class="tbl-in" placeholder="116年1月○日"></td>
+    <td><input class="tbl-in" placeholder="事件名稱"></td>
+    <td><input class="tbl-in" placeholder="請輸入具體經過說明"></td>
+    <td class="no-print"><button class="btn btn-del" onclick="delRow(this)">刪除</button></td>`;
+  document.getElementById('timeline-body').appendChild(tr);
+}
+
+function delRow(btn) {
+  btn.closest('tr').remove();
+}
+
+function fmt(n) {
+  return Number(n || 0).toLocaleString('zh-TW', { maximumFractionDigits: 2 });
+}
+
+function calcMoney() {
+  const total = parseFloat(document.getElementById('m-total').value) || 0;
+  const paid  = parseFloat(document.getElementById('m-paid').value) || 0;
+  const done  = parseFloat(document.getElementById('m-done').value) || 0;
+  const fix   = parseFloat(document.getElementById('m-fix').value) || 0;
+
+  const unpaid = Math.max(0, total - paid);
+  const paidPct = total > 0 ? ((paid / total) * 100).toFixed(2) : '0.00';
+  const refundClaim = (paid - done) + fix;
+
+  document.getElementById('money-summary').innerHTML = `
+    <div>• <strong>目前付款比例：</strong>已付新台幣 <strong>${fmt(paid)}</strong> 元（占總價 <strong>${paidPct}%</strong>）；尚未驗收合法暫停給付之尾款餘額：<strong>${fmt(unpaid)}</strong> 元（依民法 §264 行使同時履行抗辯權）。</div>
+    <div style="margin-top:6px;">• <strong>若相對人逾期拒絕根治修復之結算求償金額：</strong>(A) 已付金額 ${fmt(paid)} 元 － (B) 現場合格工項價值 ${fmt(done)} 元 ＋ (C) 第三方抓漏修復與違約損害 ${fmt(fix)} 元 ＝ <strong style="font-size:1.15rem;color:#34d399;">應退還並賠償屋主新台幣 ${fmt(refundClaim)} 元</strong>。</div>
+  `;
+}
+
+function handlePhotos(files) {
+  const box = document.getElementById('photo-container');
+  Array.from(files).forEach((file, idx) => {
+    const reader = new FileReader();
+    reader.onload = e => {
+      const card = document.createElement('div');
+      card.className = 'photo-card';
+      card.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong style="font-size:0.88rem;">證據照片 #${box.children.length + 1}</strong>
+          <button class="btn btn-del no-print" onclick="this.closest('.photo-card').remove()">移除照片</button>
+        </div>
+        <img src="${e.target.result}" alt="現場漏水起泡證據照片">
+        <input class="tbl-in" style="margin-bottom:6px;" placeholder="【拍攝位置與日期】例：客廳主牆（116/01/02拍攝）">
+        <textarea class="tbl-in" rows="2" placeholder="【瑕疵說明】例：尚未驗收即嚴重滲漏水，導致油漆吸水鼓起大水泡並剝落，設計師與工班互推未修。"></textarea>
+      `;
+      box.appendChild(card);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+calcMoney();
+</script>
+</body>
+</html>
